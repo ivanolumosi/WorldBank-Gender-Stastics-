@@ -1,0 +1,1283 @@
+Series Name,Series Code,Country Name,Country Code,2020 [YR2020],2021 [YR2021],2022 [YR2022],2023 [YR2023],2024 [YR2024]
+A woman can apply for a passport in the same way as a man (1=yes; 0=no),SG.APL.PSPT.EQ,Kenya,KEN,1,1,1,1,..
+A woman can be "head of household" in the same way as a man (1=yes; 0=no),SG.HLD.HEAD.EQ,Kenya,KEN,1,1,1,1,..
+A woman can choose where to live in the same way as a man (1=yes; 0=no),SG.LOC.LIVE.EQ,Kenya,KEN,1,1,1,1,..
+A woman can get a job in the same way as a man (1=yes; 0=no),SG.GET.JOBS.EQ,Kenya,KEN,1,1,1,1,..
+A woman can obtain a judgment of divorce in the same way as a man (1=yes; 0=no),SG.OBT.DVRC.EQ,Kenya,KEN,1,1,1,1,..
+A woman can open a bank account in the same way as a man (1=yes; 0=no),SG.OPN.BANK.EQ,Kenya,KEN,1,1,1,1,..
+A woman can register a business in the same way as a man (1=yes; 0=no),SG.BUS.REGT.EQ,Kenya,KEN,0,0,0,0,..
+A woman can sign a contract in the same way as a man (1=yes; 0=no),SG.CNT.SIGN.EQ,Kenya,KEN,1,1,1,1,..
+A woman can travel outside her home in the same way as a man (1=yes; 0=no),SG.HME.TRVL.EQ,Kenya,KEN,1,1,1,1,..
+A woman can travel outside the country in the same way as a man (1=yes; 0=no),SG.CTR.TRVL.EQ,Kenya,KEN,1,1,1,1,..
+A woman can work at night in the same way as a man (1=yes; 0=no),SG.NGT.WORK.EQ,Kenya,KEN,1,1,1,1,..
+A woman can work in a job deemed dangerous in the same way as a man (1=yes; 0=no),SG.DNG.WORK.DN.EQ,Kenya,KEN,1,1,1,1,..
+A woman can work in an industrial job in the same way as a man (1=yes; 0=no),SG.IND.WORK.EQ,Kenya,KEN,1,1,1,1,..
+A woman has the same rights to remarry as a man (1=yes; 0=no),SG.REM.RIGT.EQ,Kenya,KEN,1,1,1,1,..
+"About one month can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income  (% age 15+)",fin24bb,Kenya,KEN,..,..,..,..,24.9254334697945
+"About one month can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, men (% age 15+)",fin24bb.2,Kenya,KEN,..,..,..,..,28.3390094850134
+"About one month can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, women (% age 15+)",fin24bb.1,Kenya,KEN,..,..,..,..,21.6614631730831
+"About two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income  (% age 15+)",fin24bc,Kenya,KEN,..,..,..,..,17.3195245234523
+"About two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, men (% age 15+)",fin24bc.2,Kenya,KEN,..,..,..,..,17.885594662517
+"About two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, women (% age 15+)",fin24bc.1,Kenya,KEN,..,..,..,..,16.7782633616896
+"Access to anti-retroviral drugs, female (%)",SH.HIV.ARTC.FE.ZS,Kenya,KEN,84,96,97,..,..
+"Access to anti-retroviral drugs, male (%)",SH.HIV.ARTC.MA.ZS,Kenya,KEN,76,87,89,..,..
+Accessed government services/info online in past three months  (% age 15+),con30g,Kenya,KEN,..,..,..,..,27.6725290974041
+"Accessed government services/info online in past three months, men (% age 15+)",con30g.2,Kenya,KEN,..,..,..,..,37.3409916225097
+"Accessed government services/info online in past three months, women (% age 15+)",con30g.1,Kenya,KEN,..,..,..,..,18.4278032274902
+Accessed online info to learn/train/educate in past three months  (% age 15+),con30e,Kenya,KEN,..,..,..,..,40.1466677642861
+"Accessed online info to learn/train/educate in past three months, men (% age 15+)",con30e.2,Kenya,KEN,..,..,..,..,50.2731291468237
+"Accessed online info to learn/train/educate in past three months, women (% age 15+)",con30e.1,Kenya,KEN,..,..,..,..,30.4640156082953
+Account  (% age 15+),account.t.d,Kenya,KEN,..,79.1951576168317,..,..,90.1199173733613
+"Account, men (% age 15+)",account.t.d.2,Kenya,KEN,..,83.2449956430141,..,..,93.8895090496553
+"Account, women (% age 15+)",account.t.d.1,Kenya,KEN,..,75.3574331684213,..,..,86.5155344015748
+"Adjusted net enrollment rate, primary (% of primary school age children)",SE.PRM.TENR,Kenya,KEN,..,..,..,..,..
+"Adjusted net enrollment rate, primary, female (% of primary school age children)",SE.PRM.TENR.FE,Kenya,KEN,..,..,..,..,..
+"Adjusted net enrollment rate, primary, male (% of primary school age children)",SE.PRM.TENR.MA,Kenya,KEN,..,..,..,..,..
+"Adolescent fertility rate (births per 1,000 women ages 15-19)",SP.ADO.TFRT,Kenya,KEN,59.38,59.513,57.272,56.313,..
+"Age at first marriage, female",SP.DYN.SMAM.FE,Kenya,KEN,..,..,..,..,..
+"Age at first marriage, male",SP.DYN.SMAM.MA,Kenya,KEN,..,..,..,..,..
+Age dependency ratio (% of working-age population),SP.POP.DPND,Kenya,KEN,72.6322381007686,70.9579167427054,69.3054789511188,67.6739373442667,66.1190997974295
+"Age population, age 0, female, interpolated",SP.POP.AG00.FE.IN,Kenya,KEN,698090,704415,712737,721002,730706.5
+"Age population, age 0, male, interpolated",SP.POP.AG00.MA.IN,Kenya,KEN,708878.5,715019,723441.5,731997.5,741725.5
+"Age population, age 01, female, interpolated",SP.POP.AG01.FE.IN,Kenya,KEN,691798.5,691859,698513,707643,716037.5
+"Age population, age 01, male, interpolated",SP.POP.AG01.MA.IN,Kenya,KEN,702100,701925,708483.5,717995,726649.5
+"Age population, age 02, female, interpolated",SP.POP.AG02.FE.IN,Kenya,KEN,688383.5,687315.5,687852,695330,704491.5
+"Age population, age 02, male, interpolated",SP.POP.AG02.MA.IN,Kenya,KEN,698585,697379,697861.5,705538.5,715040.5
+"Age population, age 03, female, interpolated",SP.POP.AG03.FE.IN,Kenya,KEN,684090.5,684857.5,684338.5,685786.5,693301.5
+"Age population, age 03, male, interpolated",SP.POP.AG03.MA.IN,Kenya,KEN,694141,694616,694188.5,695849,703522.5
+"Age population, age 04, female, interpolated",SP.POP.AG04.FE.IN,Kenya,KEN,681021.5,681257.5,682516.5,682860.5,684360
+"Age population, age 04, male, interpolated",SP.POP.AG04.MA.IN,Kenya,KEN,691121.5,690851,692031,692694,694370
+"Age population, age 05, female, interpolated",SP.POP.AG05.FE.IN,Kenya,KEN,677337.5,678765,679372.5,681382,681781.5
+"Age population, age 05, male, interpolated",SP.POP.AG05.MA.IN,Kenya,KEN,687371.5,688523,688784,690861,691546
+Antiretroviral therapy coverage for PMTCT (% of pregnant women living with HIV),SH.HIV.PMTC.ZS,Kenya,KEN,99,99,90,..,..
+Bank or similar financial institution account  (% age 15+),fiaccount.t.d,Kenya,KEN,..,50.5732474178534,..,..,45.4278443671719
+"Bank or similar financial institution account, men (% age 15+)",fiaccount.t.d.2,Kenya,KEN,..,56.6988435138565,..,..,57.3062136250947
+"Bank or similar financial institution account, women (% age 15+)",fiaccount.t.d.1,Kenya,KEN,..,44.7684844256706,..,..,34.0700646492522
+"Birth rate, crude (per 1,000 people)",SP.DYN.CBRT.IN,Kenya,KEN,27.782,27.611,27.342,27.106,..
+Births attended by skilled health staff (% of total),SH.STA.BRTC.ZS,Kenya,KEN,..,..,..,..,..
+Borrowed any money  (% age 15+),borrow.any.t.d,Kenya,KEN,..,76.1588256168321,..,..,81.8839858905867
+Borrowed any money from a formal bank or similar financial institution or using a mobile money account  (% age 15+),fin22a.22a1.22g.d,Kenya,KEN,..,39.6867384230357,..,..,37.5464332767464
+"Borrowed any money from a formal bank or similar financial institution or using a mobile money account, men (% age 15+)",fin22a.22a1.22g.d.2,Kenya,KEN,..,42.3238169141974,..,..,45.5166672666537
+"Borrowed any money from a formal bank or similar financial institution or using a mobile money account, women (% age 15+)",fin22a.22a1.22g.d.1,Kenya,KEN,..,37.187779073926,..,..,29.9255082160725
+"Borrowed any money, men (% age 15+)",borrow.any.t.d.2,Kenya,KEN,..,79.7908513077471,..,..,85.831039431392
+"Borrowed any money, women (% age 15+)",borrow.any.t.d.1,Kenya,KEN,..,72.7170302410258,..,..,78.1099186194081
+Borrowed for health or medical purposes  (% age 15+),fin22d,Kenya,KEN,..,26.634855150269,..,..,27.443020405687
+"Borrowed for health or medical purposes, men (% age 15+)",fin22d.2,Kenya,KEN,..,28.4873052637012,..,..,25.0733732529225
+"Borrowed for health or medical purposes, women (% age 15+)",fin22d.1,Kenya,KEN,..,24.8794286260925,..,..,29.7088137806778
+Borrowed from a formal bank or similar financial institution  (% age 15+),fin22a,Kenya,KEN,..,22.1745117338,..,..,12.6129604153793
+"Borrowed from a formal bank or similar financial institution, men (% age 15+)",fin22a.2,Kenya,KEN,..,25.3423736533586,..,..,16.6510487378116
+"Borrowed from a formal bank or similar financial institution, women (% age 15+)",fin22a.1,Kenya,KEN,..,19.1725691723248,..,..,8.75184811521251
+Borrowed from a savings club  (% age 15+),fin22c,Kenya,KEN,..,19.2110261742144,..,..,16.5442959633744
+"Borrowed from a savings club, men (% age 15+)",fin22c.2,Kenya,KEN,..,15.5429239669016,..,..,13.4038872194625
+"Borrowed from a savings club, women (% age 15+)",fin22c.1,Kenya,KEN,..,22.6870085293759,..,..,19.5470710045518
+Borrowed from family or friends  (% age 15+),fin22b,Kenya,KEN,..,54.3931114501527,..,..,49.5657956509386
+"Borrowed from family or friends, men (% age 15+)",fin22b.2,Kenya,KEN,..,56.3549671535307,..,..,52.7343020882406
+"Borrowed from family or friends, women (% age 15+)",fin22b.1,Kenya,KEN,..,52.5340095432538,..,..,46.53615434511
+Borrowed to start or operate a business  (% age 15+),fin22e,Kenya,KEN,..,..,..,..,19.3244205190992
+"Borrowed to start or operate a business, men (% age 15+)",fin22e.2,Kenya,KEN,..,..,..,..,19.6353838519119
+"Borrowed to start or operate a business, women (% age 15+)",fin22e.1,Kenya,KEN,..,..,..,..,19.0270856781165
+Buys data package for internet use  (% age 15+),con27,Kenya,KEN,..,..,..,..,54.3149130335412
+"Buys data package for internet use, men (% age 15+)",con27.2,Kenya,KEN,..,..,..,..,64.4518271819399
+"Buys data package for internet use, women (% age 15+)",con27.1,Kenya,KEN,..,..,..,..,44.6222662217592
+Buys data package monthly  (% age 15+),con28m,Kenya,KEN,..,..,..,..,6.07550547701557
+"Buys data package monthly, men (% age 15+)",con28m.2,Kenya,KEN,..,..,..,..,..
+"Buys data package monthly, women (% age 15+)",con28m.1,Kenya,KEN,..,..,..,..,..
+Can change PIN or password on mobile phone without help  (% age 15+),con19,Kenya,KEN,..,..,..,..,57.4047372210053
+"Can change PIN or password on mobile phone without help, men (% age 15+)",con19.2,Kenya,KEN,..,..,..,..,63.5055223964425
+"Can change PIN or password on mobile phone without help, women (% age 15+)",con19.1,Kenya,KEN,..,..,..,..,51.5713292317101
+Can send a text message on a mobile phone  (% age 15+),con16,Kenya,KEN,..,..,..,..,71.9292663938361
+"Can send a text message on a mobile phone, men (% age 15+)",con16.2,Kenya,KEN,..,..,..,..,78.5892428441793
+"Can send a text message on a mobile phone, women (% age 15+)",con16.1,Kenya,KEN,..,..,..,..,65.5611746291288
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total)",SH.DTH.COMM.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 0-4 (% of population ages 0-4)",SH.DTH.COMM.0004.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 0-4, female (% of female population ages 0-4)",SH.DTH.COMM.0004.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 0-4, male (% of male population ages 0-4)",SH.DTH.COMM.0004.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 15-59 (% of population ages 15-59)",SH.DTH.COMM.1559.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 15-59, female (% of female population ages 15-59)",SH.DTH.COMM.1559.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 15-59, male (% of male population ages 15-59)",SH.DTH.COMM.1559.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 5-14 (% of population ages 5-14)",SH.DTH.COMM.0514.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 5-14, female (% of female population ages 5-14)",SH.DTH.COMM.0514.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 5-14, male (% of male population ages 5-14)",SH.DTH.COMM.0514.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 60+ (% of population ages 60+)",SH.DTH.COMM.60UP.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 60+, female (% of female population ages 60+)",SH.DTH.COMM.60UP.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 60+, male (% of male population ages 60+)",SH.DTH.COMM.60UP.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, female (% of female population)",SH.DTH.COMM.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, male (% of male population)",SH.DTH.COMM.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury (% of total)",SH.DTH.INJR.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 0-4 (% of population ages 0-4)",SH.DTH.INJR.0004.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 0-4, female (% of female population ages 0-4)",SH.DTH.INJR.0004.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 0-4, male (% of male population ages 0-4)",SH.DTH.INJR.0004.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 15-59 (% of population ages 15-59)",SH.DTH.INJR.1559.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 15-59, female (% of female population ages 15-59)",SH.DTH.INJR.1559.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 15-59, male (% of male population ages 15-59)",SH.DTH.INJR.1559.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 5-14 (% of population ages 5-14)",SH.DTH.INJR.0514.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 5-14, female (% of female population ages 5-14)",SH.DTH.INJR.0514.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 5-14, male (% of male population ages 5-14)",SH.DTH.INJR.0514.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 60+ (% of population ages 60+)",SH.DTH.INJR.60UP.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 60+, female (% of female population ages 60+)",SH.DTH.INJR.60UP.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, ages 60+, male (% of male population ages 60+)",SH.DTH.INJR.60UP.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, female (% of female population)",SH.DTH.INJR.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by injury, male (% of male population)",SH.DTH.INJR.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases (% of total)",SH.DTH.NCOM.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 0-4 (% of population ages 0-4)",SH.DTH.NCOM.0004.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 0-4, female (% of female population ages 0-4)",SH.DTH.NCOM.0004.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 0-4, male (% of male population ages 0-4)",SH.DTH.NCOM.0004.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 15-59 (% of population ages 15-59)",SH.DTH.NCOM.1559.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 15-59, female (% of female population ages 15-59)",SH.DTH.NCOM.1559.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 15-59, male (% of male population ages 15-59)",SH.DTH.NCOM.1559.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 5-14 (% of population ages 5-14)",SH.DTH.NCOM.0514.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 5-14, female (% of female population ages 5-14)",SH.DTH.NCOM.0514.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 5-14, male (% of male population ages 5-14)",SH.DTH.NCOM.0514.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 60+ (% of population ages 60+)",SH.DTH.NCOM.60UP.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 60+, female (% of female population ages 60+)",SH.DTH.NCOM.60UP.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, ages 60+, male (% of male population ages 60+)",SH.DTH.NCOM.60UP.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, female (% of female population)",SH.DTH.NCOM.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cause of death, by non-communicable diseases, male (% of male population)",SH.DTH.NCOM.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Children in employment, female (% of female children ages 7-14)",SL.TLF.0714.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Children in employment, male (% of male children ages 7-14)",SL.TLF.0714.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Children in employment, total (% of children ages 7-14)",SL.TLF.0714.ZS,Kenya,KEN,..,..,..,..,..
+Children out of school (% of primary school age),SE.PRM.UNER.ZS,Kenya,KEN,..,..,..,..,..
+"Children out of school, primary",SE.PRM.UNER,Kenya,KEN,..,..,..,..,..
+"Children out of school, primary, female",SE.PRM.UNER.FE,Kenya,KEN,..,..,..,..,..
+"Children out of school, primary, male",SE.PRM.UNER.MA,Kenya,KEN,..,..,..,..,..
+Coming up with emergency funds in 30 days: not possible  (% age 15+),fin24aN,Kenya,KEN,..,5.85984365430595,..,..,3.39819961927769
+"Coming up with emergency funds in 30 days: not possible, men (% age 15+)",fin24aN.2,Kenya,KEN,..,..,..,..,..
+"Coming up with emergency funds in 30 days: not possible, women (% age 15+)",fin24aN.1,Kenya,KEN,..,..,..,..,..
+Coming up with emergency funds in 30 days: possible  (% age 15+),fin24aP,Kenya,KEN,..,94.140156345694,..,..,96.6018003807223
+Coming up with emergency funds in 30 days: possible and not difficult at all  (% age 15+),fin24aND,Kenya,KEN,..,15.0486326751292,..,..,13.5056795362446
+"Coming up with emergency funds in 30 days: possible and not difficult at all, men (% age 15+)",fin24aND.2,Kenya,KEN,..,19.0419008318618,..,..,17.3595920448709
+"Coming up with emergency funds in 30 days: possible and not difficult at all, women (% age 15+)",fin24aND.1,Kenya,KEN,..,11.2645152030046,..,..,9.8206712346281
+Coming up with emergency funds in 30 days: possible and not difficult or somewhat difficult  (% age 15+),fin24aSD_ND,Kenya,KEN,..,47.3428269852882,..,..,49.7722862769545
+"Coming up with emergency funds in 30 days: possible and not difficult or somewhat difficult, men (% age 15+)",fin24aSD_ND.2,Kenya,KEN,..,51.7512708613256,..,..,54.7959459740962
+"Coming up with emergency funds in 30 days: possible and not difficult or somewhat difficult, women (% age 15+)",fin24aSD_ND.1,Kenya,KEN,..,43.1652789616054,..,..,44.9687969276173
+Coming up with emergency funds in 30 days: possible and somewhat difficult  (% age 15+),fin24aSD,Kenya,KEN,..,32.294194310159,..,..,36.2666067407099
+"Coming up with emergency funds in 30 days: possible and somewhat difficult, men (% age 15+)",fin24aSD.2,Kenya,KEN,..,32.7093700294638,..,..,37.4363539292254
+"Coming up with emergency funds in 30 days: possible and somewhat difficult, women (% age 15+)",fin24aSD.1,Kenya,KEN,..,31.9007637586008,..,..,35.1481256929891
+Coming up with emergency funds in 30 days: possible and very difficult  (% age 15+),fin24aVD,Kenya,KEN,..,46.7973293604058,..,..,46.8295141037678
+"Coming up with emergency funds in 30 days: possible and very difficult, men (% age 15+)",fin24aVD.2,Kenya,KEN,..,44.7357983405409,..,..,43.1479263742096
+"Coming up with emergency funds in 30 days: possible and very difficult, women (% age 15+)",fin24aVD.1,Kenya,KEN,..,48.750886007596,..,..,50.3497500500135
+"Coming up with emergency funds in 30 days: possible, men (% age 15+)",fin24aP.2,Kenya,KEN,..,96.4870692018665,..,..,97.9438723483058
+"Coming up with emergency funds in 30 days: possible, women (% age 15+)",fin24aP.1,Kenya,KEN,..,91.9161649692014,..,..,95.3185469776307
+Completeness of birth registration (%),SP.REG.BRTH.ZS,Kenya,KEN,..,..,..,..,..
+"Completeness of birth registration, female (%)",SP.REG.BRTH.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Completeness of birth registration, male (%)",SP.REG.BRTH.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Comprehensive correct knowledge of HIV/AIDS, ages 15-24, female (2 prevent ways and reject 3 misconceptions)",SH.HIV.1524.KW.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Comprehensive correct knowledge of HIV/AIDS, ages 15-24, male (2 prevent ways and reject 3 misconceptions)",SH.HIV.1524.KW.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Comprehensive correct knowledge of HIV/AIDS, ages 15-49, female (2 prevent ways and reject 3 misconceptions)",SH.HIV.KNOW.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Comprehensive correct knowledge of HIV/AIDS, ages 15-49, male (2 prevent ways and reject 3 misconceptions)",SH.HIV.KNOW.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Condom use at last high-risk sex, adult female (% ages 15-49)",SH.CON.AIDS.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Condom use at last high-risk sex, adult male (% ages 15-49)",SH.CON.AIDS.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Contraceptive prevalence, any method (% of married women ages 15-49)",SP.DYN.CONU.ZS,Kenya,KEN,65.1162106221682,64.7,62.5,..,..
+"Contraceptive prevalence, any modern method (% of married women ages 15-49)",SP.DYN.CONM.ZS,Kenya,KEN,61.1564439602214,60.8,56.9,..,..
+Cost of business start-up procedures (% of GNI per capita),IC.REG.COST.PC.ZS,Kenya,KEN,..,..,..,..,..
+"Cost of business start-up procedures, female (% of GNI per capita)",IC.REG.COST.PC.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Cost of business start-up procedures, male (% of GNI per capita)",IC.REG.COST.PC.MA.ZS,Kenya,KEN,..,..,..,..,..
+Criminal penalties or civil remedies exist for sexual harassment in employment (1=yes; 0=no),SG.PEN.SXHR.EM,Kenya,KEN,1,1,1,1,..
+Daily internet use  (% age 15+),con26d,Kenya,KEN,..,..,..,..,37.1441188454508
+"Daily internet use, men (% age 15+)",con26d.2,Kenya,KEN,..,..,..,..,42.8255943316892
+"Daily internet use, women (% age 15+)",con26d.1,Kenya,KEN,..,..,..,..,31.7116435919631
+Daily mobile phone use  (% age 15+),con12d,Kenya,KEN,..,..,..,..,86.9402347381439
+"Daily mobile phone use, men (% age 15+)",con12d.2,Kenya,KEN,..,..,..,..,87.4832888560397
+"Daily mobile phone use, women (% age 15+)",con12d.1,Kenya,KEN,..,..,..,..,86.4209808816555
+"Death rate, crude (per 1,000 people)",SP.DYN.CDRT.IN,Kenya,KEN,7.937,8.124,7.212,7.211,..
+Decision maker about a woman's own health care: mainly husband (% of women age 15-49),SG.DMK.HLTH.HB.ZS,Kenya,KEN,..,..,14.1,..,..
+Decision maker about a woman's own health care: mainly wife (% of women age 15-49),SG.DMK.HLTH.WF.ZS,Kenya,KEN,..,..,41.5,..,..
+Decision maker about a woman's own health care: other (% of women age 15-49),SG.DMK.HLTH.OT.ZS,Kenya,KEN,..,..,0.1,..,..
+Decision maker about a woman's own health care: someone else (% of women age 15-49),SG.DMK.HLTH.SE.ZS,Kenya,KEN,..,..,0.2,..,..
+Decision maker about a woman's own health care: wife and husband jointly (% of women age 15-49),SG.DMK.HLTH.WH.ZS,Kenya,KEN,..,..,44.2,..,..
+Decision maker about a woman's visits to her family or relatives: mainly husband (% of women age 15-49),SG.DMK.VISI.HB.ZS,Kenya,KEN,..,..,18.2,..,..
+Decision maker about a woman's visits to her family or relatives: mainly wife (% of women age 15-49),SG.DMK.VISI.WF.ZS,Kenya,KEN,..,..,23.9,..,..
+Decision maker about a woman's visits to her family or relatives: other (% of women age 15-49),SG.DMK.VISI.OT.ZS,Kenya,KEN,..,..,0.1,..,..
+Decision maker about a woman's visits to her family or relatives: someone else (% of women age 15-49),SG.DMK.VISI.SE.ZS,Kenya,KEN,..,..,0.1,..,..
+Decision maker about major household purchases: mainly husband (% of women age 15-49),SG.DMK.PRCH.HB.ZS,Kenya,KEN,..,..,21.5,..,..
+Decision maker about major household purchases: mainly wife (% of women age 15-49),SG.DMK.PRCH.WF.ZS,Kenya,KEN,..,..,19.5,..,..
+Decision maker about major household purchases: other (% of women age 15-49),SG.DMK.PRCH.OT.ZS,Kenya,KEN,..,..,0.2,..,..
+Decision maker about major household purchases: someone else (% of women age 15-49),SG.DMK.PRCH.SE.ZS,Kenya,KEN,..,..,0.2,..,..
+Decision maker about major household purchases: wife and husband jointly (% of women age 15-49),SG.DMK.PRCH.WH.ZS,Kenya,KEN,..,..,58.7,..,..
+Decision maker about Visits to her family or relatives: wife and husband jointly (% of women age 15-49),SG.DMK.VISI.WH.ZS,Kenya,KEN,..,..,57.7,..,..
+Demand for family planning satisfied by any methods (% of married women with demand for family planning),SH.FPL.SATI.ZS,Kenya,KEN,..,..,81.7,..,..
+Demand for family planning satisfied by modern methods (% of married women with demand for family planning),SH.FPL.SATM.ZS,Kenya,KEN,..,..,74.7,..,..
+Did NOT use mobile phone or card to pay for in-store purchase   (% age 15+),fin25e2b,Kenya,KEN,..,43.5294620398472,..,..,36.2661459154215
+"Did NOT use mobile phone or card to pay for in-store purchase , men (% age 15+)",fin25e2b.2,Kenya,KEN,..,39.6607340594915,..,..,34.9232698935005
+"Did NOT use mobile phone or card to pay for in-store purchase , women (% age 15+)",fin25e2b.1,Kenya,KEN,..,47.1955622291568,..,..,37.5501681338151
+Digitally enabled account  (% age 15+),dig.acc,Kenya,KEN,..,..,..,..,89.4038658611594
+"Digitally enabled account, men (% age 15+)",dig.acc.2,Kenya,KEN,..,..,..,..,93.3910463066958
+"Digitally enabled account, women (% age 15+)",dig.acc.1,Kenya,KEN,..,..,..,..,85.591430314437
+Dismissal of pregnant workers is prohibited (1=yes; 0=no),SG.DML.PRGW,Kenya,KEN,1,1,1,1,..
+Does not own a smartphone due to cost  (% age 15+),con31a,Kenya,KEN,..,..,..,..,29.523304344387
+"Does not own a smartphone due to cost, men (% age 15+)",con31a.2,Kenya,KEN,..,..,..,..,24.887903596394
+"Does not own a smartphone due to cost, women (% age 15+)",con31a.1,Kenya,KEN,..,..,..,..,33.955550846984
+"Educational attainment, at least Bachelor's or equivalent, population 25+, female (%) (cumulative)",SE.TER.CUAT.BA.FE.ZS,Kenya,KEN,2.78157997131348,4.4461841583252,4.57471990585327,..,..
+"Educational attainment, at least Bachelor's or equivalent, population 25+, male (%) (cumulative)",SE.TER.CUAT.BA.MA.ZS,Kenya,KEN,4.83524990081787,7.08959150314331,7.84363985061646,..,..
+"Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative)",SE.TER.CUAT.BA.ZS,Kenya,KEN,3.74181008338928,5.67963123321533,6.09258985519409,..,..
+"Educational attainment, at least completed lower secondary, population 25+, female (%) (cumulative)",SE.SEC.CUAT.LO.FE.ZS,Kenya,KEN,54.5940284729004,67.5824508666992,60.4714317321777,..,..
+"Educational attainment, at least completed lower secondary, population 25+, male (%) (cumulative)",SE.SEC.CUAT.LO.MA.ZS,Kenya,KEN,63.494701385498,78.748291015625,70.1211471557617,..,..
+"Educational attainment, at least completed lower secondary, population 25+, total (%) (cumulative)",SE.SEC.CUAT.LO.ZS,Kenya,KEN,58.7556991577148,72.7925796508789,64.9521102905273,..,..
+"Educational attainment, at least completed post-secondary, population 25+, female (%) (cumulative)",SE.SEC.CUAT.PO.FE.ZS,Kenya,KEN,..,5.19816112518311,..,..,..
+"Educational attainment, at least completed post-secondary, population 25+, male (%) (cumulative)",SE.SEC.CUAT.PO.MA.ZS,Kenya,KEN,..,8.42582702636719,..,..,..
+"Educational attainment, at least completed post-secondary, population 25+, total (%) (cumulative)",SE.SEC.CUAT.PO.ZS,Kenya,KEN,..,6.70423173904419,..,..,..
+"Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative)",SE.PRM.CUAT.FE.ZS,Kenya,KEN,70.4604110717773,81.7079086303711,74.5982131958008,..,..
+"Educational attainment, at least completed primary, population 25+ years, male (%) (cumulative)",SE.PRM.CUAT.MA.ZS,Kenya,KEN,78.6482772827148,90.9925689697266,83.5402984619141,..,..
+"Educational attainment, at least completed primary, population 25+ years, total (%) (cumulative)",SE.PRM.CUAT.ZS,Kenya,KEN,74.2888031005859,86.0402526855469,78.7503128051758,..,..
+"Educational attainment, at least completed short-cycle tertiary, population 25+, female (%) (cumulative)",SE.TER.CUAT.ST.FE.ZS,Kenya,KEN,..,4.4461841583252,..,..,..
+"Educational attainment, at least completed short-cycle tertiary, population 25+, male (%) (cumulative)",SE.TER.CUAT.ST.MA.ZS,Kenya,KEN,..,7.08959150314331,..,..,..
+"Educational attainment, at least completed short-cycle tertiary, population 25+, total (%) (cumulative)",SE.TER.CUAT.ST.ZS,Kenya,KEN,..,5.67963123321533,..,..,..
+"Educational attainment, at least completed upper secondary, population 25+, female (%) (cumulative)",SE.SEC.CUAT.UP.FE.ZS,Kenya,KEN,23.9990100860596,38.7080421447754,32.5698699951172,..,..
+"Educational attainment, at least completed upper secondary, population 25+, male (%) (cumulative)",SE.SEC.CUAT.UP.MA.ZS,Kenya,KEN,35.4971694946289,49.8513450622559,43.3514289855957,..,..
+"Educational attainment, at least completed upper secondary, population 25+, total (%) (cumulative)",SE.SEC.CUAT.UP.ZS,Kenya,KEN,29.3751792907715,43.907657623291,37.576099395752,..,..
+"Educational attainment, at least Master's or equivalent, population 25+, female (%) (cumulative)",SE.TER.CUAT.MS.FE.ZS,Kenya,KEN,..,0.738087952136993,..,..,..
+"Educational attainment, at least Master's or equivalent, population 25+, male (%) (cumulative)",SE.TER.CUAT.MS.MA.ZS,Kenya,KEN,..,1.30125308036804,..,..,..
+"Educational attainment, at least Master's or equivalent, population 25+, total (%) (cumulative)",SE.TER.CUAT.MS.ZS,Kenya,KEN,..,1.00086402893066,..,..,..
+"Educational attainment, Doctoral or equivalent, population 25+, female (%) (cumulative)",SE.TER.CUAT.DO.FE.ZS,Kenya,KEN,..,0.0743281468749046,..,..,..
+"Educational attainment, Doctoral or equivalent, population 25+, male (%) (cumulative)",SE.TER.CUAT.DO.MA.ZS,Kenya,KEN,..,0.127044051885605,..,..,..
+"Educational attainment, Doctoral or equivalent, population 25+, total (%) (cumulative)",SE.TER.CUAT.DO.ZS,Kenya,KEN,..,0.0989261493086815,..,..,..
+"Employers, female (% of female employment) (modeled ILO estimate)",SL.EMP.MPYR.FE.ZS,Kenya,KEN,1.27014902983016,0.856886938822443,0.851899297411471,0.830609355658832,..
+"Employers, male (% of male employment) (modeled ILO estimate)",SL.EMP.MPYR.MA.ZS,Kenya,KEN,1.27119876553593,1.11373635246703,1.05694052208191,1.0193052225922,..
+"Employers, total (% of total employment) (modeled ILO estimate)",SL.EMP.MPYR.ZS,Kenya,KEN,1.27070722368181,0.995483068854177,0.962467683048199,0.932098202958841,..
+Employment in agriculture (% of total employment) (modeled ILO estimate),SL.AGR.EMPL.ZS,Kenya,KEN,33.6450700692305,33.4331229735347,32.7804771763268,32.2537749419991,..
+"Employment in agriculture, female (% of female employment) (modeled ILO estimate)",SL.AGR.EMPL.FE.ZS,Kenya,KEN,35.6169411273832,35.667888748142,34.8005736698352,34.2490740946635,..
+"Employment in agriculture, male (% of male employment) (modeled ILO estimate)",SL.AGR.EMPL.MA.ZS,Kenya,KEN,31.9410702312855,31.5263713860813,31.0544393671163,30.5392605198729,..
+Employment in industry (% of total employment) (modeled ILO estimate),SL.IND.EMPL.ZS,Kenya,KEN,15.3184514784556,15.4999670033291,15.4445163160058,15.5659815260268,..
+"Employment in industry, female (% of female employment) (modeled ILO estimate)",SL.IND.EMPL.FE.ZS,Kenya,KEN,10.4096129267798,10.2808646021543,10.1336374199458,10.1746063512535,..
+"Employment in industry, male (% of male employment) (modeled ILO estimate)",SL.IND.EMPL.MA.ZS,Kenya,KEN,19.5604568186158,19.953011681109,19.9822854458132,20.198665542305,..
+Employment in services (% of total employment) (modeled ILO estimate),SL.SRV.EMPL.ZS,Kenya,KEN,51.036478452314,51.0669148401685,51.7750112054962,52.1802389645221,..
+"Employment in services, female (% of female employment) (modeled ILO estimate)",SL.SRV.EMPL.FE.ZS,Kenya,KEN,53.9734566995138,54.0512466497038,55.065788910219,55.576319554083,..
+"Employment in services, male (% of male employment) (modeled ILO estimate)",SL.SRV.EMPL.MA.ZS,Kenya,KEN,48.4984636572346,48.5206169328097,48.9632664752803,49.2620654456642,..
+"Employment to population ratio, 15+, female (%) (modeled ILO estimate)",SL.EMP.TOTL.SP.FE.ZS,Kenya,KEN,57.976,57.869,57.654,57.72,57.579
+"Employment to population ratio, 15+, female (%) (national estimate)",SL.EMP.TOTL.SP.FE.NE.ZS,Kenya,KEN,..,58.097,..,..,..
+"Employment to population ratio, 15+, male (%) (modeled ILO estimate)",SL.EMP.TOTL.SP.MA.ZS,Kenya,KEN,68.696,69.517,69.205,68.92,68.747
+"Employment to population ratio, 15+, male (%) (national estimate)",SL.EMP.TOTL.SP.MA.NE.ZS,Kenya,KEN,..,69.752,..,..,..
+"Employment to population ratio, 15+, total (%) (modeled ILO estimate)",SL.EMP.TOTL.SP.ZS,Kenya,KEN,63.273,63.621,63.356,63.248,63.09
+"Employment to population ratio, 15+, total (%) (national estimate)",SL.EMP.TOTL.SP.NE.ZS,Kenya,KEN,..,63.621,..,..,..
+"Employment to population ratio, ages 15-24, female (%) (modeled ILO estimate)",SL.EMP.1524.SP.FE.ZS,Kenya,KEN,28.411,27.91,27.652,27.319,27.188
+"Employment to population ratio, ages 15-24, female (%) (national estimate)",SL.EMP.1524.SP.FE.NE.ZS,Kenya,KEN,..,27.617,..,..,..
+"Employment to population ratio, ages 15-24, male (%) (modeled ILO estimate)",SL.EMP.1524.SP.MA.ZS,Kenya,KEN,34.906,35.693,35.07,34.433,34.123
+"Employment to population ratio, ages 15-24, male (%) (national estimate)",SL.EMP.1524.SP.MA.NE.ZS,Kenya,KEN,..,35.938,..,..,..
+"Employment to population ratio, ages 15-24, total (%) (modeled ILO estimate)",SL.EMP.1524.SP.ZS,Kenya,KEN,31.613,31.752,31.32,30.845,30.633
+"Employment to population ratio, ages 15-24, total (%) (national estimate)",SL.EMP.1524.SP.NE.ZS,Kenya,KEN,..,31.682,..,..,..
+Expected Years of School,HD.HCI.EYRS,Kenya,KEN,11.6346340179443,..,..,..,..
+"Expected Years of School, Female",HD.HCI.EYRS.FE,Kenya,KEN,11.3763313293457,..,..,..,..
+"Expected Years of School, Male",HD.HCI.EYRS.MA,Kenya,KEN,11.8950729370117,..,..,..,..
+Expected years of schooling,SE.SCH.LIFE,Kenya,KEN,..,..,..,..,..
+"Expected years of schooling, female",SE.SCH.LIFE.FE,Kenya,KEN,..,..,..,..,..
+"Expected years of schooling, male",SE.SCH.LIFE.MA,Kenya,KEN,..,..,..,..,..
+Experienced a natural disaster or severe weather event  (% age 15+),fin24c,Kenya,KEN,..,..,..,..,25.3468205364167
+"Experienced a natural disaster or severe weather event, men (% age 15+)",fin24c.2,Kenya,KEN,..,..,..,..,26.1954974850514
+"Experienced a natural disaster or severe weather event, women (% age 15+)",fin24c.1,Kenya,KEN,..,..,..,..,24.5353382845208
+Family member sets rules for mobile phone use  (% age 15+),con20,Kenya,KEN,..,..,..,..,13.6891346967074
+"Family member sets rules for mobile phone use, men (% age 15+)",con20.2,Kenya,KEN,..,..,..,..,15.7459372039865
+"Family member sets rules for mobile phone use, women (% age 15+)",con20.1,Kenya,KEN,..,..,..,..,11.7224750236753
+Female genital mutilation prevalence (%),SH.STA.FGMS.ZS,Kenya,KEN,..,..,14.8,..,..
+Female genital mutilation prevalence (%): Q1 (lowest),SH.STA.FGMS.Q1.ZS,Kenya,KEN,..,..,32,..,..
+Female genital mutilation prevalence (%): Q2,SH.STA.FGMS.Q2.ZS,Kenya,KEN,..,..,16.8,..,..
+Female genital mutilation prevalence (%): Q3,SH.STA.FGMS.Q3.ZS,Kenya,KEN,..,..,14.6,..,..
+Female genital mutilation prevalence (%): Q4,SH.STA.FGMS.Q4.ZS,Kenya,KEN,..,..,11,..,..
+Female genital mutilation prevalence (%): Q5 (highest),SH.STA.FGMS.Q5.ZS,Kenya,KEN,..,..,6.6,..,..
+Female headed households (% of households with a female head),SP.HOU.FEMA.ZS,Kenya,KEN,31,..,33.9,..,..
+Female migrants (% of international migrant stock),SG.POP.MIGR.FE.ZS,Kenya,KEN,49.5332558203756,..,..,..,..
+Female primary school age children out-of-school (%),SE.LPV.PRIM.OOS.FE,Kenya,KEN,..,..,..,..,..
+Female professional and technical workers (% of total),SG.GEN.TECH.ZS,Kenya,KEN,..,..,..,..,..
+Female pupils below minimum reading proficiency at end of primary (%). Low GAML threshold,SE.LPV.PRIM.BMP.FE,Kenya,KEN,..,..,..,..,..
+Female share of employment in senior and middle management (%),SL.EMP.SMGT.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Female share of graduates from Science, Technology, Engineering and Mathematics (STEM) programmes, tertiary (%)",SE.TER.GRAD.FE.SI.ZS,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in Agriculture, Forestry, Fisheries and Veterinary programmes, tertiary (%)",SE.TER.GRAD.FE.AG.ZS,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in Arts and Humanities programmes, tertiary (%)",SE.TER.GRAD.FE.HU.ZS,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in Business, Administration and Law programmes, tertiary (%)",UIS.FGP.5T8.F400,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in Education programmes, tertiary (%)",SE.TER.GRAD.FE.ED.ZS,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in Engineering, Manufacturing and Construction programmes, tertiary (%)",SE.TER.GRAD.FE.EN.ZS,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in Health and Welfare programmes, tertiary (%)",SE.TER.GRAD.FE.HL.ZS,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in Information and Communication Technologies programmes, tertiary (%)",UIS.FGP.5T8.F600,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in Natural Sciences, Mathematics and Statistics programmes, tertiary (%)",SE.TER.GRAD.FE.SC.ZS,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in other fields than Science, Technology, Engineering and Mathematics programmes, tertiary (%)",UIS.FGP.5T8.FNON500600700,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in Services programmes, tertiary (%)",SE.TER.GRAD.FE.SV.ZS,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in Social Sciences, Journalism and Information programmes, tertiary (%)",SE.TER.GRAD.FE.SS.ZS,Kenya,KEN,..,..,..,..,..
+"Female share of graduates in unknown or unspecified fields, tertiary (%)",SE.TER.GRAD.FE.OT.ZS,Kenya,KEN,..,..,..,..,..
+Fertility planning status: mistimed pregnancy (% of births),SH.FPL.MSTM.ZS,Kenya,KEN,..,..,..,..,..
+Fertility planning status: planned pregnancy (% of births),SH.FPL.WNTD.ZS,Kenya,KEN,..,..,..,..,..
+Fertility planning status: unwanted pregnancy (% of births),SH.FPL.UWTD.ZS,Kenya,KEN,..,..,..,..,..
+"Fertility rate, total (births per woman)",SP.DYN.TFRT.IN,Kenya,KEN,3.364,3.312,3.262,3.208,..
+Firms with female participation in ownership (% of firms),IC.FRM.FEMO.ZS,Kenya,KEN,..,..,..,..,..
+Firms with female top manager (% of firms),IC.FRM.FEMM.ZS,Kenya,KEN,..,..,..,..,..
+First bank or similar financial institution account ever was opened to receive a wage payment or money from the government  (% age 15+),fin4.d,Kenya,KEN,..,..,..,..,23.1060423715316
+"First bank or similar financial institution account ever was opened to receive a wage payment or money from the government, men (% age 15+)",fin4.d.2,Kenya,KEN,..,..,..,..,32.1568578569553
+"First bank or similar financial institution account ever was opened to receive a wage payment or money from the government, women (% age 15+)",fin4.d.1,Kenya,KEN,..,..,..,..,14.4518941194546
+Fraction of Children Under 5 Not Stunted,HD.HCI.STNT,Kenya,KEN,0.738091707229614,..,..,..,..
+"Fraction of Children Under 5 Not Stunted, Female",HD.HCI.STNT.FE,Kenya,KEN,0.776330709457397,..,..,..,..
+"Fraction of Children Under 5 Not Stunted, Male",HD.HCI.STNT.MA,Kenya,KEN,0.701155066490173,..,..,..,..
+GDP (current US$),NY.GDP.MKTP.CD,Kenya,KEN,100657505750.545,109703658904.994,114448978152.637,108038588970.595,124498691699.125
+GDP growth (annual %),NY.GDP.MKTP.KD.ZG,Kenya,KEN,-0.272766327438816,7.59048947333467,4.85998104287999,5.55587301319866,4.49649828461209
+GDP per capita (constant 2015 US$),NY.GDP.PCAP.KD,Kenya,KEN,1609.33414078281,1698.89578271444,1747.53198804428,1808.40479129677,1853.08785477603
+GDP per capita (Current US$),NY.GDP.PCAP.CD,Kenya,KEN,1927.66459027849,2061.35622089594,2109.56288513137,1952.30457929636,2206.1349785176
+Gini index,SI.POV.GINI,Kenya,KEN,36.2,38.7,..,..,..
+"GNI per capita, Atlas method (current US$)",NY.GNP.PCAP.CD,Kenya,KEN,1910,2070,2170,2110,2110
+"GNI per capita, PPP (current international $)",NY.GNP.PCAP.PP.CD,Kenya,KEN,4760,5260,5790,6200,6520
+"GNI, Atlas method (current US$)",NY.GNP.ATLS.CD,Kenya,KEN,99712048015.3376,110339108512.713,117689640763.894,116961158793.37,119075651821.527
+"Government expenditure on education, total (% of GDP)",SE.XPD.TOTL.GD.ZS,Kenya,KEN,5.04574871063232,4.89040184020996,4.51101779937744,3.96229314804077,..
+"Government expenditure per student, primary (% of GDP per capita)",SE.XPD.PRIM.PC.ZS,Kenya,KEN,..,..,..,..,..
+"Government expenditure per student, secondary (% of GDP per capita)",SE.XPD.SECO.PC.ZS,Kenya,KEN,..,..,..,..,..
+"Gross graduation ratio, primary, female (%)",SE.PRM.CMPL.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Gross graduation ratio, primary, male (%)",SE.PRM.CMPL.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Gross graduation ratio, primary, total (%)",SE.PRM.CMPL.ZS,Kenya,KEN,..,..,..,..,..
+"Gross graduation ratio, tertiary, female (%)",SE.TER.CMPL.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Gross graduation ratio, tertiary, male (%)",SE.TER.CMPL.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Gross graduation ratio, tertiary, total (%)",SE.TER.CMPL.ZS,Kenya,KEN,..,..,..,..,..
+"Gross intake ratio in first grade of primary education, total (% of relevant age group)",SE.PRM.GINT.ZS,Kenya,KEN,..,..,..,..,..
+Harmonized Test Scores,HD.HCI.HLOS,Kenya,KEN,454.958404541016,..,..,..,..
+"Harmonized Test Scores, Female",HD.HCI.HLOS.FE,Kenya,KEN,..,..,..,..,..
+"Harmonized Test Scores, Male",HD.HCI.HLOS.MA,Kenya,KEN,..,..,..,..,..
+Households with water 30 minutes or longer away round trip (%),SG.H2O.TM30.HH.ZS,Kenya,KEN,11.9,..,13.9,..,..
+Households with water less than 30 minutes away round trip (%),SG.H2O.TL30.HH.ZS,Kenya,KEN,37.2,..,32.2,..,..
+Households with water on the premises (%),SG.H2O.PRMS.HH.ZS,Kenya,KEN,50.6,..,53.3,..,..
+Human Capital Index (HCI) (scale 0-1),HD.HCI.OVRL,Kenya,KEN,0.546752512454987,..,..,..,..
+"Human Capital Index (HCI), Female (scale 0-1)",HD.HCI.OVRL.FE,Kenya,KEN,..,..,..,..,..
+"Human Capital Index (HCI), Female, Lower Bound (scale 0-1)",HD.HCI.OVRL.LB.FE,Kenya,KEN,..,..,..,..,..
+"Human Capital Index (HCI), Female, Upper Bound (scale 0-1)",HD.HCI.OVRL.UB.FE,Kenya,KEN,..,..,..,..,..
+"Human Capital Index (HCI), Lower Bound (scale 0-1)",HD.HCI.OVRL.LB,Kenya,KEN,0.527030169963837,..,..,..,..
+"Human Capital Index (HCI), Male (scale 0-1)",HD.HCI.OVRL.MA,Kenya,KEN,..,..,..,..,..
+"Human Capital Index (HCI), Male, Lower Bound (scale 0-1)",HD.HCI.OVRL.LB.MA,Kenya,KEN,..,..,..,..,..
+"Human Capital Index (HCI), Male, Upper Bound (scale 0-1)",HD.HCI.OVRL.UB.MA,Kenya,KEN,..,..,..,..,..
+"Human Capital Index (HCI), Upper Bound (scale 0-1)",HD.HCI.OVRL.UB,Kenya,KEN,0.564601123332977,..,..,..,..
+"ID ownership, female (% age 15+)",ID.OWN.TOTL.FE.ZS,Kenya,KEN,..,88.8577921,..,..,..
+"ID ownership, male (% age 15+)",ID.OWN.TOTL.MA.ZS,Kenya,KEN,..,93.92881874,..,..,..
+"Immunization, DPT (% of children ages 12-23 months)",SH.IMM.IDPT,Kenya,KEN,93,95,94,93,..
+"Immunization, measles (% of children ages 12-23 months)",SH.IMM.MEAS,Kenya,KEN,89,90,89,91,..
+"Incidence of HIV, ages 15-24 (per 1,000 uninfected population ages 15-24)",SH.HIV.INCD.YG.P3,Kenya,KEN,1.08,0.94,0.74,..,..
+"Incidence of HIV, ages 15-24, female (per 1,000 uninfected female population ages 15-24)",SH.HIV.INCD.YG.FE.P3,Kenya,KEN,1.68,1.46,1.16,..,..
+"Incidence of HIV, ages 15-24, male (per 1,000 uninfected male population ages 15-24)",SH.HIV.INCD.YG.MA.P3,Kenya,KEN,0.48,0.42,0.32,..,..
+"Incidence of HIV, ages 15-49 (per 1,000 uninfected population ages 15-49)",SH.HIV.INCD.ZS,Kenya,KEN,0.96,0.84,0.68,..,..
+"Incidence of HIV, ages 15-49, female (per 1,000 uninfected female population ages 15-49)",SH.HIV.INCD.FE.P3,Kenya,KEN,1.37,1.19,0.97,..,..
+"Incidence of HIV, ages 15-49, male (per 1,000 uninfected male population ages 15-49)",SH.HIV.INCD.MA.P3,Kenya,KEN,0.56,0.49,0.39,..,..
+Individuals using the Internet (% of population),IT.NET.USER.ZS,Kenya,KEN,..,..,..,35,..
+"Individuals using the Internet, female (% of female population)",IT.NET.USER.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Individuals using the Internet, male (% of male population)",IT.NET.USER.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,Kenya,KEN,5.40516207933392,6.10793603659176,7.65986268272224,7.67139634029402,4.48978854243448
+"Informal employment, female (% of total non-agricultural employment)",SL.ISV.IFRM.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Informal employment, male (% of total non-agricultural employment)",SL.ISV.IFRM.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Intentional homicides (per 100,000 people)",VC.IHR.PSRC.P5,Kenya,KEN,3.57597789241596,5.27491295544657,..,..,..
+"Intentional homicides, female (per 100,000 female)",VC.IHR.PSRC.FE.P5,Kenya,KEN,1.71340810915989,2.64157993868953,..,..,..
+"Intentional homicides, male (per 100,000 male)",VC.IHR.PSRC.MA.P5,Kenya,KEN,5.46920800980641,7.95306262262438,..,..,..
+Intermittent Preventive Treatment of malaria in pregnancy (% of pregnant women),SH.MLR.IPTP.ZS,Kenya,KEN,22,..,..,..,..
+Knowledge of any method of contraception (% of all men),SH.FPL.KNOW.AL.MA.ZS,Kenya,KEN,..,..,99.1,..,..
+Knowledge of any method of contraception (% of all women ages 15-49),SH.FPL.KNOW.AL.FE.ZS,Kenya,KEN,..,..,98.7,..,..
+Knowledge of any method of contraception (% of married men),SH.FPL.KNOW.MA.ZS,Kenya,KEN,..,..,99.8,..,..
+Knowledge of any method of contraception (% of married women ages 15-49),SH.FPL.KNOW.FE.ZS,Kenya,KEN,..,..,99.6,..,..
+Knowledge of any modern method of contraception  (% of all men),SH.FPL.KNMD.AL.MA.ZS,Kenya,KEN,..,..,99.1,..,..
+Knowledge of any modern method of contraception  (% of married men),SH.FPL.KNMD.MA.ZS,Kenya,KEN,..,..,99.8,..,..
+Knowledge of any modern method of contraception (% of all women ages 15-49),SH.FPL.KNMD.AL.FE.ZS,Kenya,KEN,..,..,98.7,..,..
+Knowledge of any modern method of contraception (% of married women ages 15-49),SH.FPL.KNMD.FE.ZS,Kenya,KEN,..,..,99.5,..,..
+"Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate)",SL.TLF.ACTI.1524.FE.ZS,Kenya,KEN,34.099,33.543,33.151,32.664,32.375
+"Labor force participation rate for ages 15-24, female (%) (national estimate)",SL.TLF.ACTI.1524.FE.NE.ZS,Kenya,KEN,..,33.334,..,..,..
+"Labor force participation rate for ages 15-24, male (%) (modeled ILO estimate)",SL.TLF.ACTI.1524.MA.ZS,Kenya,KEN,39.193,38.88,38.239,37.491,37.221
+"Labor force participation rate for ages 15-24, male (%) (national estimate)",SL.TLF.ACTI.1524.MA.NE.ZS,Kenya,KEN,..,39.154,..,..,..
+"Labor force participation rate for ages 15-24, total (%) (modeled ILO estimate)",SL.TLF.ACTI.1524.ZS,Kenya,KEN,36.61,36.178,35.667,35.056,34.783
+"Labor force participation rate for ages 15-24, total (%) (national estimate)",SL.TLF.ACTI.1524.NE.ZS,Kenya,KEN,..,36.178,..,..,..
+"Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)",SL.TLF.CACT.FE.ZS,Kenya,KEN,62.108,62.668,62.49,62.434,62.158
+"Labor force participation rate, female (% of female population ages 15+) (national estimate)",SL.TLF.CACT.FE.NE.ZS,Kenya,KEN,..,62.847,..,..,..
+"Labor force participation rate, female (% of female population ages 15-64) (modeled ILO estimate)",SL.TLF.ACTI.FE.ZS,Kenya,KEN,62.595,63.198,63.089,63.046,62.782
+"Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)",SL.TLF.CACT.MA.ZS,Kenya,KEN,72.09,72.376,72.013,71.638,71.394
+"Labor force participation rate, male (% of male population ages 15+) (national estimate)",SL.TLF.CACT.MA.NE.ZS,Kenya,KEN,..,72.583,..,..,..
+"Labor force participation rate, male (% of male population ages 15-64) (modeled ILO estimate)",SL.TLF.ACTI.MA.ZS,Kenya,KEN,72.299,72.599,72.289,71.933,71.697
+"Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate)",SL.TLF.CACT.ZS,Kenya,KEN,67.039,67.462,67.191,66.977,66.716
+"Labor force participation rate, total (% of total population ages 15+) (national estimate)",SL.TLF.CACT.NE.ZS,Kenya,KEN,..,67.462,..,..,..
+"Labor force participation rate, total (% of total population ages 15-64) (modeled ILO estimate)",SL.TLF.ACTI.ZS,Kenya,KEN,67.419,67.869,67.659,67.459,67.208
+Labor force with advanced education (% of total working-age population with advanced education),SL.TLF.ADVN.ZS,Kenya,KEN,..,67.616,..,..,..
+"Labor force with advanced education, female (% of female working-age population with advanced education)",SL.TLF.ADVN.FE.ZS,Kenya,KEN,..,62.432,..,..,..
+"Labor force with advanced education, male (% of male working-age population with advanced education)",SL.TLF.ADVN.MA.ZS,Kenya,KEN,..,71.787,..,..,..
+Labor force with basic education (% of total working-age population with basic education),SL.TLF.BASC.ZS,Kenya,KEN,..,71.181,..,..,..
+"Labor force with basic education, female (% of female working-age population with basic education)",SL.TLF.BASC.FE.ZS,Kenya,KEN,..,69.266,..,..,..
+"Labor force with basic education, male (% of male working-age population with basic education)",SL.TLF.BASC.MA.ZS,Kenya,KEN,..,73.291,..,..,..
+Labor force with intermediate education (% of total working-age population with intermediate education),SL.TLF.INTM.ZS,Kenya,KEN,..,66.689,..,..,..
+"Labor force with intermediate education, female (% of female working-age population with intermediate education)",SL.TLF.INTM.FE.ZS,Kenya,KEN,..,60.575,..,..,..
+"Labor force with intermediate education, male (% of male working-age population with intermediate education)",SL.TLF.INTM.MA.ZS,Kenya,KEN,..,72.794,..,..,..
+"Labor force, female",SL.TLF.TOTL.FE.IN,Kenya,KEN,9961932,10350263,10630417,10944800,11222421
+"Labor force, female (% of total labor force)",SL.TLF.TOTL.FE.ZS,Kenya,KEN,46.8704801518723,47.019158752771,47.0898610735261,47.2066908867942,47.1905042239425
+"Labor force, male",SL.TLF.TOTL.MA.IN,Kenya,KEN,11292535,11662664,11944425,12240027,12558634
+"Labor force, total",SL.TLF.TOTL.IN,Kenya,KEN,21254171,22012863,22574747,23184849,23781100
+Law mandates equal remuneration for females and males for work of equal value (1=yes; 0=no),SG.LAW.EQRM.WK,Kenya,KEN,1,1,1,1,..
+Learning poverty: Share of Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%),SE.LPV.PRIM,Kenya,KEN,..,..,..,79.2863388061523,..
+Learning poverty: Share of Female Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%),SE.LPV.PRIM.FE,Kenya,KEN,..,..,..,77.4186859130859,..
+Learning poverty: Share of Male Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%),SE.LPV.PRIM.MA,Kenya,KEN,..,..,..,81.0076446533203,..
+Learning-Adjusted Years of School,HD.HCI.LAYS,Kenya,KEN,8.46923923492432,..,..,..,..
+"Learning-Adjusted Years of School, Female",HD.HCI.LAYS.FE,Kenya,KEN,..,..,..,..,..
+"Learning-Adjusted Years of School, Male",HD.HCI.LAYS.MA,Kenya,KEN,..,..,..,..,..
+Length of paid maternity leave (calendar days),SH.MMR.LEVE,Kenya,KEN,90,90,90,90,..
+Length of paid parental leave for father (calendar days),SH.PAR.LEVE.MA,Kenya,KEN,0,0,0,0,..
+Length of paid parental leave for mother (calendar days),SH.PAR.LEVE.FE,Kenya,KEN,0,0,0,0,..
+Length of paid paternity leave (calendar days),SH.PTR.LEVE,Kenya,KEN,14,14,14,14,..
+Length of paid shared parental leave (calendar days),SH.PAR.LEVE,Kenya,KEN,0,0,0,0,..
+"Less than two weeks can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income  (% age 15+)",fin24ba,Kenya,KEN,..,..,..,..,10.5222497009796
+"Less than two weeks can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, men (% age 15+)",fin24ba.2,Kenya,KEN,..,..,..,..,13.0179441657906
+"Less than two weeks can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, women (% age 15+)",fin24ba.1,Kenya,KEN,..,..,..,..,8.13593324970014
+"Life expectancy at age 60, female (years)",SP.DYN.LE60.FE.IN,Kenya,KEN,17.2521,16.3081,18.0181,18.062,..
+"Life expectancy at age 60, male (years)",SP.DYN.LE60.MA.IN,Kenya,KEN,13.8973,13.3668,15.5036,15.5552,..
+"Life expectancy at birth, female (years)",SP.DYN.LE00.FE.IN,Kenya,KEN,64.24,63.636,65.869,65.92,..
+"Life expectancy at birth, male (years)",SP.DYN.LE00.MA.IN,Kenya,KEN,59.145,58.968,61.324,61.459,..
+"Life expectancy at birth, total (years)",SP.DYN.LE00.IN,Kenya,KEN,61.596,61.225,63.549,63.646,..
+Lifetime risk of maternal death (%),SH.MMR.RISK.ZS,Kenya,KEN,0.620051089911257,0.606968602480153,0.508917588333458,0.479347697308969,..
+Lifetime risk of maternal death (1 in: rate varies by country),SH.MMR.RISK,Kenya,KEN,161,165,196,209,..
+"Literacy rate, adult female (% of females ages 15 and above)",SE.ADT.LITR.FE.ZS,Kenya,KEN,..,..,80.2699966430664,..,..
+"Literacy rate, adult male (% of males ages 15 and above)",SE.ADT.LITR.MA.ZS,Kenya,KEN,..,..,85.5800018310547,..,..
+"Literacy rate, adult total (% of people ages 15 and above)",SE.ADT.LITR.ZS,Kenya,KEN,..,..,82.879997253418,..,..
+"Literacy rate, youth (ages 15-24), gender parity index (GPI)",SE.ADT.1524.LT.FM.ZS,Kenya,KEN,..,..,0.99098002910614,..,..
+"Literacy rate, youth female (% of females ages 15-24)",SE.ADT.1524.LT.FE.ZS,Kenya,KEN,..,..,95.2807235717773,..,..
+"Literacy rate, youth male (% of males ages 15-24)",SE.ADT.1524.LT.MA.ZS,Kenya,KEN,..,..,96.1475219726562,..,..
+"Literacy rate, youth total (% of people ages 15-24)",SE.ADT.1524.LT.ZS,Kenya,KEN,..,..,95.7298889160156,..,..
+Location of cooking: inside the house (% of households),SG.COK.HOUS.ZS,Kenya,KEN,..,..,49.7,..,..
+Location of cooking: other places (% of households),SG.COK.OTHR.ZS,Kenya,KEN,..,..,0,..,..
+Location of cooking: outdoors (% of households),SG.COK.OUTD.ZS,Kenya,KEN,..,..,7.9,..,..
+Location of cooking: separate building (% of households),SG.COK.SBLD.ZS,Kenya,KEN,..,..,40.8,..,..
+"Lower secondary completion rate, female (% of relevant age group)",SE.SEC.CMPT.LO.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Lower secondary completion rate, male (% of relevant age group)",SE.SEC.CMPT.LO.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Lower secondary completion rate, total (% of relevant age group)",SE.SEC.CMPT.LO.ZS,Kenya,KEN,..,..,..,..,..
+Made a digital merchant payment  (% age 15+),merchant.pay,Kenya,KEN,..,36.8139916209146,..,..,55.7570024721425
+"Made a digital merchant payment, men (% age 15+)",merchant.pay.2,Kenya,KEN,..,44.492783389911,..,..,60.3542196523766
+"Made a digital merchant payment, women (% age 15+)",merchant.pay.1,Kenya,KEN,..,29.5373828490057,..,..,51.361266078133
+Made a digital online merchant payment for an online purchase  (% age 15+),fin27a,Kenya,KEN,..,10.104321049894,..,..,12.0504444541468
+"Made a digital online merchant payment for an online purchase, men (% age 15+)",fin27a.2,Kenya,KEN,..,13.2398871374511,..,..,15.394808718492
+"Made a digital online merchant payment for an online purchase, women (% age 15+)",fin27a.1,Kenya,KEN,..,7.13298279981397,..,..,8.85265258675059
+Made a digital payment  (% age 15+),g20.made,Kenya,KEN,..,75.5558799743751,..,..,88.1083689177359
+"Made a digital payment, men (% age 15+)",g20.made.2,Kenya,KEN,..,78.5600457337349,..,..,92.2571785079052
+"Made a digital payment, women (% age 15+)",g20.made.1,Kenya,KEN,..,72.70905985287,..,..,84.1413878958834
+Made a utility payment  (% age 15+),fin30,Kenya,KEN,..,36.01224754864,..,..,52.0957281565683
+"Made a utility payment, men (% age 15+)",fin30.2,Kenya,KEN,..,41.176111737265,..,..,57.4361538901515
+"Made a utility payment, women (% age 15+)",fin30.1,Kenya,KEN,..,31.1188449688735,..,..,46.9893555758802
+Made a utility payment: using a bank or similar financial institution account  (% age 15+),fin31a,Kenya,KEN,..,14.3873978761248,..,..,11.1914386119695
+"Made a utility payment: using a bank or similar financial institution account, men (% age 15+)",fin31a.2,Kenya,KEN,..,18.7835245287729,..,..,12.6731653329992
+"Made a utility payment: using a bank or similar financial institution account, women (% age 15+)",fin31a.1,Kenya,KEN,..,10.2215219511858,..,..,9.77465106022833
+Made a utility payment: using a mobile phone  (% age 15+),fin31b,Kenya,KEN,..,30.3868953773336,..,..,49.0553361352963
+"Made a utility payment: using a mobile phone, men (% age 15+)",fin31b.2,Kenya,KEN,..,35.7363514137056,..,..,54.7916164706436
+"Made a utility payment: using a mobile phone, women (% age 15+)",fin31b.1,Kenya,KEN,..,25.317621474586,..,..,43.5704579475221
+Made a utility payment: using an account  (% age 15+),fin31a.31b,Kenya,KEN,..,31.4733560079974,..,..,49.8081356826566
+"Made a utility payment: using an account, men (% age 15+)",fin31a.31b.2,Kenya,KEN,..,36.7548130495478,..,..,55.9068396880573
+"Made a utility payment: using an account, women (% age 15+)",fin31a.31b.1,Kenya,KEN,..,26.4685195971215,..,..,43.9767176526157
+Made a utility payment: using cash only  (% age 15+),fin31d,Kenya,KEN,..,3.57335717804565,..,..,1.36817737051897
+"Made a utility payment: using cash only, men (% age 15+)",fin31d.2,Kenya,KEN,..,..,..,..,..
+"Made a utility payment: using cash only, women (% age 15+)",fin31d.1,Kenya,KEN,..,..,..,..,..
+Made or received a digital payment  (% age 15+),g20.any,Kenya,KEN,..,77.5564624499297,..,..,89.2834970616173
+"Made or received a digital payment, men (% age 15+)",g20.any.2,Kenya,KEN,..,81.5619487613904,..,..,93.2433007470087
+"Made or received a digital payment, women (% age 15+)",g20.any.1,Kenya,KEN,..,73.7607667589205,..,..,85.4972384424148
+Made regular payments to insurance agent or company   (% age 15+),fin19,Kenya,KEN,..,..,..,..,13.3104579792719
+"Made regular payments to insurance agent or company , men (% age 15+)",fin19.2,Kenya,KEN,..,..,..,..,19.0829840527349
+"Made regular payments to insurance agent or company , women (% age 15+)",fin19.1,Kenya,KEN,..,..,..,..,7.79092258390526
+Main cooking fuel: agricultural crop (% of households),SG.COK.CROP.ZS,Kenya,KEN,0.6,..,0.1,..,..
+Main cooking fuel: charcoal (% of households),SG.COK.CHCO.ZS,Kenya,KEN,7.9,..,11.4,..,..
+Main cooking fuel: dung (% of households),SG.COK.DUNG.ZS,Kenya,KEN,0.1,..,..,..,..
+Main cooking fuel: electricity  (% of households),SG.COK.ELEC.ZS,Kenya,KEN,0.6,..,0.2,..,..
+Main cooking fuel: LPG/natural gas/biogas (% of households),SG.COK.LPGN.ZS,Kenya,KEN,31.1,..,30.8,..,..
+Main cooking fuel: straw/shrubs/grass (% of households),SG.COK.STRW.ZS,Kenya,KEN,0.2,..,0.2,..,..
+Main cooking fuel: wood (% of households),SG.COK.WOOD.ZS,Kenya,KEN,54.5,..,51.6,..,..
+Main mobile phone is a basic text phone  (% age 15+),con9b,Kenya,KEN,..,..,..,..,37.6340747374795
+"Main mobile phone is a basic text phone, men (% age 15+)",con9b.2,Kenya,KEN,..,..,..,..,32.0008672914841
+"Main mobile phone is a basic text phone, women (% age 15+)",con9b.1,Kenya,KEN,..,..,..,..,43.020397378888
+Main mobile phone is a smartphone  (% age 15+),con9a,Kenya,KEN,..,..,..,..,54.9135249715155
+"Main mobile phone is a smartphone, men (% age 15+)",con9a.2,Kenya,KEN,..,..,..,..,61.3201893015791
+"Main mobile phone is a smartphone, women (% age 15+)",con9a.1,Kenya,KEN,..,..,..,..,48.7876434967515
+Main source of emergency funds in 30 days: family or friends  (% age 15+),fin24fam,Kenya,KEN,..,28.1448175940733,..,..,32.9619124684539
+"Main source of emergency funds in 30 days: family or friends, men (% age 15+)",fin24fam.2,Kenya,KEN,..,25.4753346042375,..,..,29.020220627648
+"Main source of emergency funds in 30 days: family or friends, possible and not difficult or somewhat difficult  (% age 15+)",fin24fam_SD_ND,Kenya,KEN,..,11.2460093053333,..,..,15.0626507090631
+"Main source of emergency funds in 30 days: family or friends, possible and not difficult or somewhat difficult, men (% age 15+)",fin24fam_SD_ND.2,Kenya,KEN,..,10.2306025314073,..,..,13.9527772569032
+"Main source of emergency funds in 30 days: family or friends, possible and not difficult or somewhat difficult, women (% age 15+)",fin24fam_SD_ND.1,Kenya,KEN,..,12.2082333192777,..,..,16.1238820877719
+"Main source of emergency funds in 30 days: family or friends, possible and very difficult  (% age 15+)",fin24fam_VD,Kenya,KEN,..,16.89880828874,..,..,17.8992617593908
+"Main source of emergency funds in 30 days: family or friends, possible and very difficult, men (% age 15+)",fin24fam_VD.2,Kenya,KEN,..,15.2447320728302,..,..,15.0674433707448
+"Main source of emergency funds in 30 days: family or friends, possible and very difficult, women (% age 15+)",fin24fam_VD.1,Kenya,KEN,..,18.4662509104674,..,..,20.6069709373946
+"Main source of emergency funds in 30 days: family or friends, women (% age 15+)",fin24fam.1,Kenya,KEN,..,30.6744842297451,..,..,36.7308530251665
+"Main source of emergency funds in 30 days: loan from a bank, employer, or private lender  (% age 15+)",fin24bor,Kenya,KEN,..,10.4703570712213,..,..,13.9805153735593
+"Main source of emergency funds in 30 days: loan from a bank, employer, or private lender, men (% age 15+)",fin24bor.2,Kenya,KEN,..,9.8285183671641,..,..,14.7314115275119
+"Main source of emergency funds in 30 days: loan from a bank, employer, or private lender, women (% age 15+)",fin24bor.1,Kenya,KEN,..,11.0785789483856,..,..,13.262528508322
+Main source of emergency funds in 30 days: sale of assets  (% age 15+),fin24sell,Kenya,KEN,..,15.2681850173071,..,..,25.3022607412092
+"Main source of emergency funds in 30 days: sale of assets, men (% age 15+)",fin24sell.2,Kenya,KEN,..,19.1921252439073,..,..,31.0398722665419
+"Main source of emergency funds in 30 days: sale of assets, women (% age 15+)",fin24sell.1,Kenya,KEN,..,11.5497643682917,..,..,19.816109705093
+Main source of emergency funds in 30 days: savings  (% age 15+),fin24sav,Kenya,KEN,..,14.9493427468686,..,..,9.80759617142432
+"Main source of emergency funds in 30 days: savings, men (% age 15+)",fin24sav.2,Kenya,KEN,..,17.4937255339501,..,..,..
+"Main source of emergency funds in 30 days: savings, possible and not difficult or somewhat difficult  (% age 15+)",fin24sav_SD_ND,Kenya,KEN,..,11.5814904597036,..,..,6.40161568958879
+"Main source of emergency funds in 30 days: savings, possible and not difficult or somewhat difficult, men (% age 15+)",fin24sav_SD_ND.2,Kenya,KEN,..,13.569938219087,..,..,..
+"Main source of emergency funds in 30 days: savings, possible and not difficult or somewhat difficult, women (% age 15+)",fin24sav_SD_ND.1,Kenya,KEN,..,9.69718927747437,..,..,..
+"Main source of emergency funds in 30 days: savings, women (% age 15+)",fin24sav.1,Kenya,KEN,..,12.5382240885498,..,..,..
+Main source of emergency funds in 30 days: work  (% age 15+),fin24work,Kenya,KEN,..,18.0077307205422,..,..,13.23532502436
+"Main source of emergency funds in 30 days: work, men (% age 15+)",fin24work.2,Kenya,KEN,..,17.8435410277992,..,..,13.3608714948578
+"Main source of emergency funds in 30 days: work, possible and not difficult or somewhat difficult  (% age 15+)",fin24work_SD_ND,Kenya,KEN,..,10.0514856924043,..,..,9.16587707855803
+"Main source of emergency funds in 30 days: work, possible and not difficult or somewhat difficult, men (% age 15+)",fin24work_SD_ND.2,Kenya,KEN,..,10.7019456434207,..,..,..
+"Main source of emergency funds in 30 days: work, possible and not difficult or somewhat difficult, women (% age 15+)",fin24work_SD_ND.1,Kenya,KEN,..,9.43509411313904,..,..,..
+"Main source of emergency funds in 30 days: work, women (% age 15+)",fin24work.1,Kenya,KEN,..,18.1633208438861,..,..,13.1152808393954
+Male and female surviving spouses have equal rights to inherit assets (1=yes; 0=no),SG.IHT.ASST.EQ,Kenya,KEN,0,0,0,0,..
+Male primary school age children out-of-school (%),SE.LPV.PRIM.OOS.MA,Kenya,KEN,..,..,..,..,..
+Male pupils below minimum reading proficiency at end of primary (%). Low GAML threshold,SE.LPV.PRIM.BMP.MA,Kenya,KEN,..,..,..,..,..
+"Mandatory retirement age, female",SG.AGE.RTRE.FE,Kenya,KEN,..,..,..,..,..
+"Mandatory retirement age, male",SG.AGE.RTRE.MA,Kenya,KEN,..,..,..,..,..
+"Maternal mortality ratio (modeled estimate, per 100,000 live births)",SH.STA.MMRT,Kenya,KEN,184,183,155,149,..
+"Maternal mortality ratio (national estimate, per 100,000 live births)",SH.STA.MMRT.NE,Kenya,KEN,..,..,..,..,..
+Men who believe religion requires female genital mutilation  (% of men who have heard about FGM),SH.STA.FGMO.RE.MA.ZS,Kenya,KEN,..,..,3.3,..,..
+Men who believe that female genital mutilation should not be continued (% of men who have heard about FGM),SH.STA.FGMO.NO.MA.ZS,Kenya,KEN,..,..,91.9,..,..
+Men who do not own a house (% of men),SG.OWN.HSNO.MA.ZS,Kenya,KEN,..,..,53,..,..
+Men who do not own a house (% of men): Q1 (lowest),SG.OWN.HSNO.MA.Q1.ZS,Kenya,KEN,..,..,42.9,..,..
+Men who do not own a house (% of men): Q2,SG.OWN.HSNO.MA.Q2.ZS,Kenya,KEN,..,..,44.3,..,..
+Men who do not own a house (% of men): Q3,SG.OWN.HSNO.MA.Q3.ZS,Kenya,KEN,..,..,51.7,..,..
+Men who do not own a house (% of men): Q4,SG.OWN.HSNO.MA.Q4.ZS,Kenya,KEN,..,..,61.6,..,..
+Men who do not own a house (% of men): Q5 (highest),SG.OWN.HSNO.MA.Q5.ZS,Kenya,KEN,..,..,70.5,..,..
+Men who do not own land (% of men),SG.OWN.LDNO.MA.ZS,Kenya,KEN,..,..,66.4,..,..
+Men who do not own land (% of men): Q1 (lowest),SG.OWN.LDNO.MA.Q1.ZS,Kenya,KEN,..,..,63.9,..,..
+Men who do not own land (% of men): Q2,SG.OWN.LDNO.MA.Q2.ZS,Kenya,KEN,..,..,63.8,..,..
+Men who do not own land (% of men): Q3,SG.OWN.LDNO.MA.Q3.ZS,Kenya,KEN,..,..,65.4,..,..
+Men who do not own land (% of men): Q4,SG.OWN.LDNO.MA.Q4.ZS,Kenya,KEN,..,..,73.7,..,..
+Men who do not own land (% of men): Q5 (highest),SG.OWN.LDNO.MA.Q5.ZS,Kenya,KEN,..,..,74.1,..,..
+Men who initiated sexual intercourse before age 15 (% of men ages 15-19),SG.SXL.SX15.YG.MA.ZS,Kenya,KEN,..,..,18.4,..,..
+Men who initiated sexual intercourse by age 15 (% of men ages 20-24),SG.SXL.SX15.OL.MA.ZS,Kenya,KEN,..,..,19.4,..,..
+Men who own a house alone (% of men),SG.OWN.HSAL.MA.ZS,Kenya,KEN,..,..,36.3,..,..
+Men who own a house alone (% of men): Q1 (lowest),SG.OWN.HSAL.MA.Q1.ZS,Kenya,KEN,..,..,43.8,..,..
+Men who own a house alone (% of men): Q2,SG.OWN.HSAL.MA.Q2.ZS,Kenya,KEN,..,..,43.9,..,..
+Men who own a house alone (% of men): Q3,SG.OWN.HSAL.MA.Q3.ZS,Kenya,KEN,..,..,38.2,..,..
+Men who own a house alone (% of men): Q4,SG.OWN.HSAL.MA.Q4.ZS,Kenya,KEN,..,..,29.8,..,..
+Men who own a house alone (% of men): Q5 (highest),SG.OWN.HSAL.MA.Q5.ZS,Kenya,KEN,..,..,22.4,..,..
+Men who own a house both alone and jointly (% of men),SG.OWN.HSAJ.MA.ZS,Kenya,KEN,..,..,0.6,..,..
+Men who own a house both alone and jointly (% of men): Q1 (lowest),SG.OWN.HSAJ.MA.Q1.ZS,Kenya,KEN,..,..,1,..,..
+Men who own a house both alone and jointly (% of men): Q2,SG.OWN.HSAJ.MA.Q2.ZS,Kenya,KEN,..,..,1.5,..,..
+Men who own a house both alone and jointly (% of men): Q3,SG.OWN.HSAJ.MA.Q3.ZS,Kenya,KEN,..,..,0.4,..,..
+Men who own a house both alone and jointly (% of men): Q4,SG.OWN.HSAJ.MA.Q4.ZS,Kenya,KEN,..,..,0.5,..,..
+Men who own a house both alone and jointly (% of men): Q5 (highest),SG.OWN.HSAJ.MA.Q5.ZS,Kenya,KEN,..,..,0.1,..,..
+Men who own a house jointly (% of men),SG.OWN.HSJT.MA.ZS,Kenya,KEN,..,..,10.2,..,..
+Men who own a house jointly (% of men): Q1 (lowest),SG.OWN.HSJT.MA.Q1.ZS,Kenya,KEN,..,..,12.3,..,..
+Men who own a house jointly (% of men): Q2,SG.OWN.HSJT.MA.Q2.ZS,Kenya,KEN,..,..,10.3,..,..
+Men who own a house jointly (% of men): Q3,SG.OWN.HSJT.MA.Q3.ZS,Kenya,KEN,..,..,9.7,..,..
+Men who own a house jointly (% of men): Q4,SG.OWN.HSJT.MA.Q4.ZS,Kenya,KEN,..,..,8,..,..
+Men who own a house jointly (% of men): Q5 (highest),SG.OWN.HSJT.MA.Q5.ZS,Kenya,KEN,..,..,7.1,..,..
+Men who own land alone (% of men),SG.OWN.LDAL.MA.ZS,Kenya,KEN,..,..,26.2,..,..
+Men who own land alone (% of men): Q1 (lowest),SG.OWN.LDAL.MA.Q1.ZS,Kenya,KEN,..,..,26.1,..,..
+Men who own land alone (% of men): Q2,SG.OWN.LDAL.MA.Q2.ZS,Kenya,KEN,..,..,29.2,..,..
+Men who own land alone (% of men): Q3,SG.OWN.LDAL.MA.Q3.ZS,Kenya,KEN,..,..,26.8,..,..
+Men who own land alone (% of men): Q4,SG.OWN.LDAL.MA.Q4.ZS,Kenya,KEN,..,..,20,..,..
+Men who own land alone (% of men): Q5 (highest),SG.OWN.LDAL.MA.Q5.ZS,Kenya,KEN,..,..,21,..,..
+Men who own land both alone and jointly (% of men),SG.OWN.LDAJ.MA.ZS,Kenya,KEN,..,..,0.2,..,..
+Men who own land both alone and jointly (% of men): Q1 (lowest),SG.OWN.LDAJ.MA.Q1.ZS,Kenya,KEN,..,..,0.3,..,..
+Men who own land both alone and jointly (% of men): Q2,SG.OWN.LDAJ.MA.Q2.ZS,Kenya,KEN,..,..,0.4,..,..
+Men who own land both alone and jointly (% of men): Q3,SG.OWN.LDAJ.MA.Q3.ZS,Kenya,KEN,..,..,0.2,..,..
+Men who own land both alone and jointly (% of men): Q4,SG.OWN.LDAJ.MA.Q4.ZS,Kenya,KEN,..,..,0.2,..,..
+Men who own land both alone and jointly (% of men): Q5 (highest),SG.OWN.LDAJ.MA.Q5.ZS,Kenya,KEN,..,..,0.1,..,..
+Men who own land jointly (% of men),SG.OWN.LDJT.MA.ZS,Kenya,KEN,..,..,7.2,..,..
+Men who own land jointly (% of men): Q1 (lowest),SG.OWN.LDJT.MA.Q1.ZS,Kenya,KEN,..,..,9.7,..,..
+Men who own land jointly (% of men): Q2,SG.OWN.LDJT.MA.Q2.ZS,Kenya,KEN,..,..,6.6,..,..
+Men who own land jointly (% of men): Q3,SG.OWN.LDJT.MA.Q3.ZS,Kenya,KEN,..,..,7.6,..,..
+Men who own land jointly (% of men): Q4,SG.OWN.LDJT.MA.Q4.ZS,Kenya,KEN,..,..,6.1,..,..
+Men who own land jointly (% of men): Q5 (highest),SG.OWN.LDJT.MA.Q5.ZS,Kenya,KEN,..,..,4.8,..,..
+Mobile money account  (% age 15+),mobileaccount.t.d,Kenya,KEN,..,68.6586915682757,..,..,87.4994112747318
+"Mobile money account, men (% age 15+)",mobileaccount.t.d.2,Kenya,KEN,..,71.4192115036634,..,..,91.6719907971862
+"Mobile money account, women (% age 15+)",mobileaccount.t.d.1,Kenya,KEN,..,66.0427561215072,..,..,83.5097020779134
+"More than two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income  (% age 15+)",fin24bd,Kenya,KEN,..,..,..,..,46.5511858478216
+"More than two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, men (% age 15+)",fin24bd.2,Kenya,KEN,..,..,..,..,40.0794516118837
+"More than two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, women (% age 15+)",fin24bd.1,Kenya,KEN,..,..,..,..,52.7392854302347
+"Mortality caused by road traffic injury (per 100,000 population)",SH.STA.TRAF.P5,Kenya,KEN,..,..,..,..,..
+"Mortality caused by road traffic injury, female (per 100,000 female population)",SH.STA.TRAF.FE.P5,Kenya,KEN,..,..,..,..,..
+"Mortality caused by road traffic injury, male (per 100,000 male population)",SH.STA.TRAF.MA.P5,Kenya,KEN,..,..,..,..,..
+"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70 (%)",SH.DYN.NCOM.ZS,Kenya,KEN,18.8,18,..,..,..
+"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, female (%)",SH.DYN.NCOM.FE.ZS,Kenya,KEN,17.4,17.8,..,..,..
+"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, male (%)",SH.DYN.NCOM.MA.ZS,Kenya,KEN,20.4,18.3,..,..,..
+"Mortality rate attributed to household and ambient air pollution, age-standardized (per 100,000 population)",SH.STA.AIRP.P5,Kenya,KEN,..,..,..,..,..
+"Mortality rate attributed to household and ambient air pollution, age-standardized, female (per 100,000 female population)",SH.STA.AIRP.FE.P5,Kenya,KEN,..,..,..,..,..
+"Mortality rate attributed to household and ambient air pollution, age-standardized, male (per 100,000 male population)",SH.STA.AIRP.MA.P5,Kenya,KEN,..,..,..,..,..
+"Mortality rate attributed to unintentional poisoning (per 100,000 population)",SH.STA.POIS.P5,Kenya,KEN,1.63,1.49,..,..,..
+"Mortality rate attributed to unintentional poisoning, female (per 100,000 female population)",SH.STA.POIS.P5.FE,Kenya,KEN,1.09,1.05,..,..,..
+"Mortality rate attributed to unintentional poisoning, male (per 100,000 male population)",SH.STA.POIS.P5.MA,Kenya,KEN,2.17,1.95,..,..,..
+"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (per 100,000 population)",SH.STA.WASH.P5,Kenya,KEN,..,..,..,..,..
+"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene, female (per 100,000 female population)",SH.STA.WASH.FE.P5,Kenya,KEN,..,..,..,..,..
+"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene, male (per 100,000 male population)",SH.STA.WASH.MA.P5,Kenya,KEN,..,..,..,..,..
+"Mortality rate, adult, female (per 1,000 female adults)",SP.DYN.AMRT.FE,Kenya,KEN,293.733,295.126,274.323,274.702,..
+"Mortality rate, adult, male (per 1,000 male adults)",SP.DYN.AMRT.MA,Kenya,KEN,377.431,374.89,358.362,356.092,..
+"Mortality rate, infant (per 1,000 live births)",SP.DYN.IMRT.IN,Kenya,KEN,36.9,36.4,35.8,34.7,..
+"Mortality rate, infant, female (per 1,000 live births)",SP.DYN.IMRT.FE.IN,Kenya,KEN,32.9,32.4,31.9,30.9,..
+"Mortality rate, infant, male (per 1,000 live births)",SP.DYN.IMRT.MA.IN,Kenya,KEN,40.7,40.1,39.5,38.3,..
+"Mortality rate, under-5 (per 1,000 live births)",SH.DYN.MORT,Kenya,KEN,42.8,41.9,41.1,39.9,..
+"Mortality rate, under-5, female (per 1,000 live births)",SH.DYN.MORT.FE,Kenya,KEN,38.2,37.5,36.7,35.6,..
+"Mortality rate, under-5, male (per 1,000 live births)",SH.DYN.MORT.MA,Kenya,KEN,47.1,46.2,45.3,44,..
+Most worrying financial issue: money for old age  (% age 15+),fin45a,Kenya,KEN,..,..,..,..,7.47292247245848
+"Most worrying financial issue: money for old age, men (% age 15+)",fin45a.2,Kenya,KEN,..,..,..,..,..
+"Most worrying financial issue: money for old age, women (% age 15+)",fin45a.1,Kenya,KEN,..,..,..,..,..
+Most worrying financial issue: money to pay for monthly expenses or bills  (% age 15+),fin45d,Kenya,KEN,..,..,..,..,30.0576109642227
+"Most worrying financial issue: money to pay for monthly expenses or bills, men (% age 15+)",fin45d.2,Kenya,KEN,..,..,..,..,27.2767173537154
+"Most worrying financial issue: money to pay for monthly expenses or bills, women (% age 15+)",fin45d.1,Kenya,KEN,..,..,..,..,32.7166272282646
+Most worrying financial issue: paying for medical costs in case of a serious illness or accident  (% age 15+),fin45c,Kenya,KEN,..,..,..,..,20.0459149835039
+"Most worrying financial issue: paying for medical costs in case of a serious illness or accident, men (% age 15+)",fin45c.2,Kenya,KEN,..,..,..,..,21.486278396595
+"Most worrying financial issue: paying for medical costs in case of a serious illness or accident, women (% age 15+)",fin45c.1,Kenya,KEN,..,..,..,..,18.6686779230608
+Most worrying financial issue: paying school or education fees  (% age 15+),fin45e,Kenya,KEN,..,..,..,..,32.3818274866793
+"Most worrying financial issue: paying school or education fees, men (% age 15+)",fin45e.2,Kenya,KEN,..,..,..,..,30.6439388826778
+"Most worrying financial issue: paying school or education fees, women (% age 15+)",fin45e.1,Kenya,KEN,..,..,..,..,34.043550195406
+Natural disaster in the past three years: Damage to home or livestock  (% age 15+),fin24d2,Kenya,KEN,..,..,..,..,16.4622732261821
+"Natural disaster in the past three years: Damage to home or livestock, men (% age 15+)",fin24d2.2,Kenya,KEN,..,..,..,..,17.9414990893462
+"Natural disaster in the past three years: Damage to home or livestock, women (% age 15+)",fin24d2.1,Kenya,KEN,..,..,..,..,15.0478769279982
+"Natural disaster in the past three years: Income lost or unable to work, by self or household member  (% age 15+)",fin24d1,Kenya,KEN,..,..,..,..,19.9649342771238
+"Natural disaster in the past three years: Income lost or unable to work, by self or household member, men (% age 15+)",fin24d1.2,Kenya,KEN,..,..,..,..,20.1503089056131
+"Natural disaster in the past three years: Income lost or unable to work, by self or household member, women (% age 15+)",fin24d1.1,Kenya,KEN,..,..,..,..,19.787684003963
+Net intake rate in grade 1 (% of official school-age population),SE.PRM.NINT.ZS,Kenya,KEN,..,..,..,..,..
+"Net intake rate in grade 1, female (% of official school-age population)",SE.PRM.NINT.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Net intake rate in grade 1, male (% of official school-age population)",SE.PRM.NINT.MA.ZS,Kenya,KEN,..,..,..,..,..
+No account because someone in the family has one  (% age 15+),fin11e,Kenya,KEN,..,..,..,..,..
+"No account because someone in the family has one, men (% age 15+)",fin11e.2,Kenya,KEN,..,..,..,..,..
+"No account because someone in the family has one, women (% age 15+)",fin11e.1,Kenya,KEN,..,..,..,..,..
+Number of female business owners,IC.WEF.LLCO.FE,Kenya,KEN,..,..,..,..,..
+Number of female directors,IC.WEF.LLCD.FE,Kenya,KEN,..,..,..,..,..
+Number of female sole proprietors,IC.WEF.SOLO.FE,Kenya,KEN,..,..,..,..,..
+Number of infant deaths,SH.DTH.IMRT,Kenya,KEN,53095,52765,52477,51498,..
+"Number of infant deaths, female",SH.DTH.IMRT.FE,Kenya,KEN,23449,23294,23174,22729,..
+"Number of infant deaths, male",SH.DTH.IMRT.MA,Kenya,KEN,29646,29471,29303,28769,..
+Number of male business owners,IC.WEF.LLCO.MA,Kenya,KEN,..,..,..,..,..
+Number of male directors,IC.WEF.LLCD.MA,Kenya,KEN,..,..,..,..,..
+Number of male sole proprietors,IC.WEF.SOLO.MA,Kenya,KEN,..,..,..,..,..
+Number of maternal deaths,SH.MMR.DTHS,Kenya,KEN,2700,2700,2300,2200,..
+Number of stillbirths,SH.DTH.STLB,Kenya,KEN,28144,27121,25717,24798,..
+"Number of under-five deaths, female",SH.DTH.MORT.FE,Kenya,KEN,27316,26944,26635,26110,..
+"Number of under-five deaths, male",SH.DTH.MORT.MA,Kenya,KEN,34325,33882,33589,32926,..
+Own a mobile phone  (% age 15+),con1,Kenya,KEN,..,..,..,..,92.7322933914797
+"Own a mobile phone, men (% age 15+)",con1.2,Kenya,KEN,..,..,..,..,93.6989094857674
+"Own a mobile phone, women (% age 15+)",con1.1,Kenya,KEN,..,..,..,..,91.8080408756395
+Owns a credit card  (% age 15+),fin10,Kenya,KEN,..,6.34590954126198,..,..,4.44203648889533
+"Owns a credit card, men (% age 15+)",fin10.2,Kenya,KEN,..,..,..,..,..
+"Owns a credit card, women (% age 15+)",fin10.1,Kenya,KEN,..,..,..,..,..
+Owns a debit card  (% age 15+),fin2.t.d,Kenya,KEN,..,22.4163204740197,..,..,19.5141765353341
+"Owns a debit card, men (% age 15+)",fin2.t.d.2,Kenya,KEN,..,27.3937873989282,..,..,24.8622500476575
+"Owns a debit card, women (% age 15+)",fin2.t.d.1,Kenya,KEN,..,17.6995524488841,..,..,14.4004913526904
+Paid leave is available to fathers (1=yes; 0=no),SH.PTR.LEVE.AL,Kenya,KEN,1,1,1,1,..
+Paid leave of at least 14 weeks available to mothers (1=yes; 0=no),SH.MMR.LEVE.AL,Kenya,KEN,0,0,0,0,..
+Paid off all credit card balances in full by their due date  (% age 15+),fin22h,Kenya,KEN,..,2.20028487680675,..,..,1.98122275212007
+"Paid off all credit card balances in full by their due date, men (% age 15+)",fin22h.2,Kenya,KEN,..,..,..,..,..
+"Paid off all credit card balances in full by their due date, women (% age 15+)",fin22h.1,Kenya,KEN,..,..,..,..,..
+"Part time employment, female (% of total female employment)",SL.TLF.PART.FE.ZS,Kenya,KEN,..,49.14,..,..,..
+"Part time employment, male (% of total male employment)",SL.TLF.PART.MA.ZS,Kenya,KEN,..,33.31,..,..,..
+"Part time employment, total (% of total employment)",SL.TLF.PART.ZS,Kenya,KEN,..,40.92,..,..,..
+People practicing open defecation (% of population),SH.STA.ODFC.ZS,Kenya,KEN,7.46586547542652,6.95590914342268,6.45017567960218,..,..
+"People practicing open defecation, rural (% of rural population)",SH.STA.ODFC.RU.ZS,Kenya,KEN,9.95416561770253,9.34289371323212,8.7316218087617,..,..
+"People practicing open defecation, urban (% of urban population)",SH.STA.ODFC.UR.ZS,Kenya,KEN,1.06579323341779,0.965450363634687,0.865107493851582,..,..
+Percentage of students in lower secondary vocational education who are female (%),UIS.FEP.2.V,Kenya,KEN,..,..,..,..,..
+Percentage of students in post-secondary non-tertiary vocational education who are female (%),UIS.FEP.4.V,Kenya,KEN,..,..,..,..,..
+Percentage of students in upper secondary vocational education who are female (%),UIS.FEP.3.V,Kenya,KEN,..,..,..,..,..
+"Persistence to grade 5, female (% of cohort)",SE.PRM.PRS5.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Persistence to grade 5, male (% of cohort)",SE.PRM.PRS5.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Phone has a lock (PIN, password, fingerprint)  (% age 15+)",con18,Kenya,KEN,..,..,..,..,64.1116194892139
+"Phone has a lock (PIN, password, fingerprint), men (% age 15+)",con18.2,Kenya,KEN,..,..,..,..,70.1088733983518
+"Phone has a lock (PIN, password, fingerprint), women (% age 15+)",con18.1,Kenya,KEN,..,..,..,..,58.37720533409
+"Population ages 00-04, female",SP.POP.0004.FE,Kenya,KEN,3443384,3449705,3465957,3492622,3528897
+"Population ages 00-04, male",SP.POP.0004.MA,Kenya,KEN,3494826,3499790,3516006,3544074,3581308
+Population ages 0-14 (% of total),SP.POP.0014.TO.ZS,Kenya,KEN,39.2841689244817,38.6874677694824,38.0712456350252,37.4471305296838,36.8360577038471
+"Population ages 0-14, female",SP.POP.0014.FE.IN,Kenya,KEN,10194045,10230040,10260529,10291799,10322203
+"Population ages 0-14, male",SP.POP.0014.MA.IN,Kenya,KEN,10319101,10359108,10394058,10431069,10465469
+"Population ages 0-14, total",SP.POP.0014.TO,Kenya,KEN,20513146,20589148,20654588,20722869,20787672
+"Population ages 05-09, female",SP.POP.0509.FE,Kenya,KEN,3409519,3390851,3380053,3381524,3388382
+"Population ages 05-09, male",SP.POP.0509.MA,Kenya,KEN,3457849,3439206,3427991,3429202,3435928
+"Population ages 10-14, female",SP.POP.1014.FE,Kenya,KEN,3341142,3389485,3414519,3417653,3404924
+"Population ages 10-14, male",SP.POP.1014.MA,Kenya,KEN,3366425,3420112,3450061,3457793,3448232
+"Population ages 15-19, female",SP.POP.1519.FE,Kenya,KEN,2936420,3014340,3092230,3172146,3248339
+"Population ages 15-19, male",SP.POP.1519.MA,Kenya,KEN,2897336,2983031,3069407,3161694,3249793
+Population ages 15-64 (% of total),SP.POP.1564.TO.ZS,Kenya,KEN,57.9266087955257,58.4939282822839,59.0648344880137,59.6395616274435,60.1977733059809
+"Population ages 15-64, female",SP.POP.1564.FE.IN,Kenya,KEN,15211252,15661617,16126766,16614458,17106066
+"Population ages 15-64, male",SP.POP.1564.MA.IN,Kenya,KEN,15036479,15468364,15917360,16389481,16865309
+"Population ages 15-64, total",SP.POP.1564.TO,Kenya,KEN,30247731,31129981,32044126,33003939,33971376
+"Population ages 20-24, female",SP.POP.2024.FE,Kenya,KEN,2510900,2587207,2667961,2748381,2825518
+"Population ages 20-24, male",SP.POP.2024.MA,Kenya,KEN,2400391,2478918,2565105,2656349,2746677
+"Population ages 25-29, female",SP.POP.2529.FE,Kenya,KEN,2173924,2216195,2266716,2329283,2398974
+"Population ages 25-29, male",SP.POP.2529.MA,Kenya,KEN,2086900,2115254,2154192,2207719,2272318
+"Population ages 30-34, female",SP.POP.3034.FE,Kenya,KEN,1910231,1956109,1995878,2035667,2074899
+"Population ages 30-34, male",SP.POP.3034.MA,Kenya,KEN,1917393,1947766,1970234,1989185,2007389
+"Population ages 35-39, female",SP.POP.3539.FE,Kenya,KEN,1549180,1604215,1661666,1723626,1785063
+"Population ages 35-39, male",SP.POP.3539.MA,Kenya,KEN,1610316,1662154,1713247,1763311,1809226
+"Population ages 40-44, female",SP.POP.4044.FE,Kenya,KEN,1241322,1283869,1329890,1379252,1431402
+"Population ages 40-44, male",SP.POP.4044.MA,Kenya,KEN,1288865,1335686,1384822,1434822,1485485
+"Population ages 45-49, female",SP.POP.4549.FE,Kenya,KEN,1008406,1038094,1069806,1105171,1143515
+"Population ages 45-49, male",SP.POP.4549.MA,Kenya,KEN,1027378,1060412,1095353,1132578,1172638
+"Population ages 50-54, female",SP.POP.5054.FE,Kenya,KEN,809162,837630,866504,894909,923017
+"Population ages 50-54, male",SP.POP.5054.MA,Kenya,KEN,804148,833519,863481,892786,921713
+"Population ages 55-59, female",SP.POP.5559.FE,Kenya,KEN,622633,650918,678575,704449,729898
+"Population ages 55-59, male",SP.POP.5559.MA,Kenya,KEN,595906,623504,650975,677041,702620
+"Population ages 60-64, female",SP.POP.6064.FE,Kenya,KEN,449076,473043,497541,521576,545438
+"Population ages 60-64, male",SP.POP.6064.MA,Kenya,KEN,407843,428121,450543,473996,497450
+Population ages 65 and above (% of total),SP.POP.65UP.TO.ZS,Kenya,KEN,2.78922227999252,2.81860394823365,2.86391987696116,2.91330784287267,2.96616899017204
+"Population ages 65 and above, female",SP.POP.65UP.FE.IN,Kenya,KEN,828440,854409,884623,915734,948603
+"Population ages 65 and above, male",SP.POP.65UP.MA.IN,Kenya,KEN,628017,645629,669125,696461,725293
+"Population ages 65 and above, total",SP.POP.65UP.TO,Kenya,KEN,1456458,1500038,1553747,1612196,1673896
+"Population ages 65-69, female",SP.POP.6569.FE,Kenya,KEN,297533,315693,335062,354892,374732
+"Population ages 65-69, male",SP.POP.6569.MA,Kenya,KEN,254063,268032,283919,301125,318515
+"Population ages 70-74, female",SP.POP.7074.FE,Kenya,KEN,206033,210544,217698,226703,236247
+"Population ages 70-74, male",SP.POP.7074.MA,Kenya,KEN,181207,181404,183307,186379,189472
+"Population ages 75-79, female",SP.POP.7579.FE,Kenya,KEN,141213,143147,145789,149553,154522
+"Population ages 75-79, male",SP.POP.7579.MA,Kenya,KEN,95955,100103,105930,113683,122037
+"Population ages 80 and above, female",SP.POP.80UP.FE,Kenya,KEN,183662,185026,186074,184587,183101
+"Population ages 80 and above, male",SP.POP.80UP.MA,Kenya,KEN,96792,96089,95968,95275,95269
+"Population, female",SP.POP.TOTL.FE.IN,Kenya,KEN,26233737,26746066,27271918,27821991,28376872
+"Population, female (% of total)",SP.POP.TOTL.FE.ZS,Kenya,KEN,50.2395172116508,50.2564546013367,50.2685352885381,50.2755543007444,50.2842320208524
+"Population, male",SP.POP.TOTL.MA.IN,Kenya,KEN,25983597,26473100,26980543,27517012,28056072
+"Population, total",SP.POP.TOTL,Kenya,KEN,52217334,53219166,54252461,55339003,56432944
+Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population),SI.POV.DDAY,Kenya,KEN,44.4,46.4,..,..,..
+Poverty headcount ratio at national poverty lines (% of population),SI.POV.NAHC,Kenya,KEN,..,38.6,..,..,..
+Prefers receiving government news by phone call  (% age 15+),con17b,Kenya,KEN,..,..,..,..,15.828200401514
+"Prefers receiving government news by phone call, men (% age 15+)",con17b.2,Kenya,KEN,..,..,..,..,15.9717448123705
+"Prefers receiving government news by phone call, women (% age 15+)",con17b.1,Kenya,KEN,..,..,..,..,15.6909470662415
+Prefers receiving government news by SMS or text  (% age 15+),con17a,Kenya,KEN,..,..,..,..,74.9033856171704
+"Prefers receiving government news by SMS or text, men (% age 15+)",con17a.2,Kenya,KEN,..,..,..,..,75.6991879851471
+"Prefers receiving government news by SMS or text, women (% age 15+)",con17a.1,Kenya,KEN,..,..,..,..,74.1424606283762
+Pregnant women receiving prenatal care (%),SH.STA.ANVC.ZS,Kenya,KEN,92.8,..,..,..,..
+Pregnant women receiving prenatal care of at least four visits (% of pregnant women),SH.STA.ANV4.ZS,Kenya,KEN,58.5,..,..,..,..
+"Prevalence of anemia among non-pregnant women (% of women ages 15-49), with Hb<120 g/L",SH.ANM.NPRG.ZS,Kenya,KEN,29.2,29.9,30.7,31.7,..
+"Prevalence of anemia among pregnant women (any age), with Hb<110 g/L",SH.PRG.ANEM,Kenya,KEN,38.9,39.1,39.5,39.8,..
+Prevalence of anemia among women of reproductive age (% of women ages 15-49),SH.ANM.ALLW.ZS,Kenya,KEN,29.8,30.5,31.3,32.2,..
+Prevalence of current tobacco use (% of adults),SH.PRV.SMOK,Kenya,KEN,11.3,11,10.7,..,..
+"Prevalence of current tobacco use, females (% of female adults)",SH.PRV.SMOK.FE,Kenya,KEN,2.9,2.8,2.7,..,..
+"Prevalence of current tobacco use, males (% of male adults)",SH.PRV.SMOK.MA,Kenya,KEN,19.7,19.2,18.7,..,..
+"Prevalence of HIV, female (% ages 15-24)",SH.HIV.1524.FE.ZS,Kenya,KEN,2,1.9,1.7,..,..
+"Prevalence of HIV, male (% ages 15-24)",SH.HIV.1524.MA.ZS,Kenya,KEN,1.2,1.2,1.1,..,..
+"Prevalence of obesity, female (% of female population ages 18+)",SH.STA.OB18.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Prevalence of obesity, male (% of male population ages 18+)",SH.STA.OB18.MA.ZS,Kenya,KEN,..,..,..,..,..
+Prevalence of overweight (% of adults),SH.STA.OWAD.ZS,Kenya,KEN,32.08,32.89,33.71,..,..
+"Prevalence of overweight (modeled estimate, % of children under 5)",SH.STA.OWGH.ME.ZS,Kenya,KEN,3.7,3.7,3.8,4,4.3
+"Prevalence of overweight, female (% of female adults)",SH.STA.OWAD.FE.ZS,Kenya,KEN,43.09,44.09,45.09,..,..
+"Prevalence of overweight, female (modeled estimate, % of children under 5)",SH.STA.OWGH.ME.FE.ZS,Kenya,KEN,3.4,3.5,3.6,3.8,4
+"Prevalence of overweight, male (% of male adults)",SH.STA.OWAD.MA.ZS,Kenya,KEN,20.76,21.35,21.96,..,..
+"Prevalence of overweight, male (modeled estimate, % of children under 5)",SH.STA.OWGH.ME.MA.ZS,Kenya,KEN,3.9,4,4.1,4.3,4.6
+"Prevalence of overweight, weight for height (% of children under 5)",SH.STA.OWGH.ZS,Kenya,KEN,..,..,3.4,..,..
+"Prevalence of overweight, weight for height, female (% of children under 5)",SH.STA.OWGH.FE.ZS,Kenya,KEN,..,..,3.8,..,..
+"Prevalence of overweight, weight for height, male (% of children under 5)",SH.STA.OWGH.MA.ZS,Kenya,KEN,..,..,3,..,..
+"Prevalence of severe wasting, weight for height (% of children under 5)",SH.SVR.WAST.ZS,Kenya,KEN,..,..,0.6,..,..
+"Prevalence of severe wasting, weight for height, female (% of children under 5)",SH.SVR.WAST.FE.ZS,Kenya,KEN,..,..,0.5,..,..
+"Prevalence of severe wasting, weight for height, male (% of children under 5)",SH.SVR.WAST.MA.ZS,Kenya,KEN,..,..,0.6,..,..
+"Prevalence of stunting, height for age (% of children under 5)",SH.STA.STNT.ZS,Kenya,KEN,..,..,17.6,..,..
+"Prevalence of stunting, height for age (modeled estimate, % of children under 5)",SH.STA.STNT.ME.ZS,Kenya,KEN,20,19.2,18.7,18.2,17.9
+"Prevalence of stunting, height for age, female (% of children under 5)",SH.STA.STNT.FE.ZS,Kenya,KEN,..,..,15.6,..,..
+"Prevalence of stunting, height for age, female (modeled estimate, % of children under 5)",SH.STA.STNT.ME.FE.ZS,Kenya,KEN,17.9,17.2,16.7,16.3,16
+"Prevalence of stunting, height for age, male (% of children under 5)",SH.STA.STNT.MA.ZS,Kenya,KEN,..,..,19.6,..,..
+"Prevalence of stunting, height for age, male (modeled estimate, % of children under 5)",SH.STA.STNT.ME.MA.ZS,Kenya,KEN,22,21.2,20.7,20.2,19.8
+Prevalence of syphilis (% of women attending antenatal care),SH.PRG.SYPH.ZS,Kenya,KEN,1.25,1.14,0.93,..,..
+"Prevalence of underweight, weight for age (% of children under 5)",SH.STA.MALN.ZS,Kenya,KEN,..,..,9.8,..,..
+"Prevalence of underweight, weight for age, female (% of children under 5)",SH.STA.MALN.FE.ZS,Kenya,KEN,..,..,8.9,..,..
+"Prevalence of underweight, weight for age, male (% of children under 5)",SH.STA.MALN.MA.ZS,Kenya,KEN,..,..,10.7,..,..
+"Prevalence of wasting, weight for height (% of children under 5)",SH.STA.WAST.ZS,Kenya,KEN,..,..,4.5,..,..
+"Prevalence of wasting, weight for height, female (% of children under 5)",SH.STA.WAST.FE.ZS,Kenya,KEN,..,..,4,..,..
+"Prevalence of wasting, weight for height, male (% of children under 5)",SH.STA.WAST.MA.ZS,Kenya,KEN,..,..,5,..,..
+"Primary completion rate, female (% of relevant age group)",SE.PRM.CMPT.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Primary completion rate, male (% of relevant age group)",SE.PRM.CMPT.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Primary completion rate, total (% of relevant age group)",SE.PRM.CMPT.ZS,Kenya,KEN,..,..,..,..,..
+"Primary education, pupils (% female)",SE.PRM.ENRL.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Primary education, teachers (% female)",SE.PRM.TCHR.FE.ZS,Kenya,KEN,..,..,..,..,..
+Probability of Survival to Age 5,HD.HCI.MORT,Kenya,KEN,0.958882212638855,..,..,..,..
+"Probability of Survival to Age 5, Female",HD.HCI.MORT.FE,Kenya,KEN,0.962614238262177,..,..,..,..
+"Probability of Survival to Age 5, Male",HD.HCI.MORT.MA,Kenya,KEN,0.955308020114899,..,..,..,..
+Progression to secondary school (%),SE.SEC.PROG.ZS,Kenya,KEN,..,..,..,..,..
+"Progression to secondary school, female (%)",SE.SEC.PROG.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Progression to secondary school, male (%)",SE.SEC.PROG.MA.ZS,Kenya,KEN,..,..,..,..,..
+Proportion of seats held by women in national parliaments (%),SG.GEN.PARL.ZS,Kenya,KEN,21.7765042979943,21.6138328530259,23.4285714285714,23.2758620689655,23.2758620689655
+"Proportion of time spent on unpaid domestic and care work, female (% of 24 hour day)",SG.TIM.UWRK.FE,Kenya,KEN,..,18.69542,..,..,..
+"Proportion of time spent on unpaid domestic and care work, male (% of 24 hour day)",SG.TIM.UWRK.MA,Kenya,KEN,..,3.61125,..,..,..
+Proportion of women in ministerial level positions (%),SG.GEN.MNST.ZS,Kenya,KEN,30.4347826086957,..,31.8181818181818,31.8181818181818,30
+Proportion of women subjected to physical and/or sexual violence in the last 12 months (% of ever-partnered women ages 15-49),SG.VAW.1549.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 15+)",SG.VAW.15PL.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 15-19)",SG.VAW.1519.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 15-49)",SG.VAW.1549.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 20-24)",SG.VAW.2024.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 25-29)",SG.VAW.2529.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 30-34)",SG.VAW.3034.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 35-44)",SG.VAW.3544.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 45-54)",SG.VAW.4554.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 55-64)",SG.VAW.5564.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 65+)",SG.VAW.65PL.ME.ZS,Kenya,KEN,..,..,..,..,..
+Proportion of women who have ever experienced any form of sexual violence (% of women ages 15-49),SG.VAW.AFSX.ZS,Kenya,KEN,..,..,..,..,..
+Proportion of women who have ever experienced intimate partner violence (% of ever-married women ages 15-49),SG.VAW.IPVE.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 15+)",SG.VAW.15PL.LT.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 15-19)",SG.VAW.1519.LT.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 15-49)",SG.VAW.1549.LT.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 20-24)",SG.VAW.2024.LT.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 25-29)",SG.VAW.2529.LT.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 30-34)",SG.VAW.3034.LT.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 35-44)",SG.VAW.3544.LT.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 45-54)",SG.VAW.4554.LT.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 55-64)",SG.VAW.5564.LT.ME.ZS,Kenya,KEN,..,..,..,..,..
+"Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 65+)",SG.VAW.65PL.LT.ME.ZS,Kenya,KEN,..,..,..,..,..
+Proportion of women who have sought help to stop physical or sexual violence (% of ever-married women ages 15-49),SG.VAW.HLPV.ZS,Kenya,KEN,..,..,..,..,..
+Pupils below minimum reading proficiency at end of primary (%). Low GAML threshold,SE.LPV.PRIM.BMP,Kenya,KEN,..,..,..,..,..
+Purchased food on credit  (% age 15+),fin22f,Kenya,KEN,..,..,..,..,55.4234136451275
+"Purchased food on credit, men (% age 15+)",fin22f.2,Kenya,KEN,..,..,..,..,60.6944009177041
+"Purchased food on credit, women (% age 15+)",fin22f.1,Kenya,KEN,..,..,..,..,50.383436267934
+"Rate of out-of-school youth of upper secondary school age, female (%)",UIS.ROFST.3.F.CP,Kenya,KEN,..,..,..,..,..
+"Rate of out-of-school youth of upper secondary school age, male (%)",UIS.ROFST.3.M.CP,Kenya,KEN,..,..,..,..,..
+Ratio of female to male labor force participation rate (%) (modeled ILO estimate),SL.TLF.CACT.FM.ZS,Kenya,KEN,86.1534193369399,86.5867138277882,86.7759987779984,87.1520701303777,87.0633386559094
+Ratio of female to male labor force participation rate (%) (national estimate),SL.TLF.CACT.FM.NE.ZS,Kenya,KEN,..,86.5863907526556,..,..,..
+Ratio of female to male youth unemployment rate (% ages 15-24) (modeled ILO estimate),SL.UEM.1524.FM.ZS,Kenya,KEN,152.509829020755,204.904831625183,200.132722007722,200.613045610593,192.514718250631
+Ratio of female to male youth unemployment rate (%) (national estimate),SL.UEM.1524.FM.NE.ZS,Kenya,KEN,..,208.802045288532,..,..,..
+Read a text message on a mobile phone  (% age 15+),con14,Kenya,KEN,..,..,..,..,76.7606117408366
+"Read a text message on a mobile phone, men (% age 15+)",con14.2,Kenya,KEN,..,..,..,..,83.0686807764125
+"Read a text message on a mobile phone, women (% age 15+)",con14.1,Kenya,KEN,..,..,..,..,70.7290044557109
+Read news online in past three months  (% age 15+),con30d,Kenya,KEN,..,..,..,..,48.1344256625366
+"Read news online in past three months, men (% age 15+)",con30d.2,Kenya,KEN,..,..,..,..,57.9854763880226
+"Read news online in past three months, women (% age 15+)",con30d.1,Kenya,KEN,..,..,..,..,38.7151138276654
+Reason for cash payment for in-store purchases: used to paying it with cash  (% age 15+),fin25e4d,Kenya,KEN,..,..,..,..,28.1289669621123
+"Reason for cash payment for in-store purchases: used to paying it with cash, men (% age 15+)",fin25e4d.2,Kenya,KEN,..,..,..,..,26.1646219589962
+"Reason for cash payment for in-store purchases: used to paying it with cash, women (% age 15+)",fin25e4d.1,Kenya,KEN,..,..,..,..,30.0072212368317
+Received a public sector pension  (% age 15+),fin38,Kenya,KEN,..,1.92829452686831,..,..,1.64811772236521
+"Received a public sector pension, men (% age 15+)",fin38.2,Kenya,KEN,..,..,..,..,..
+"Received a public sector pension, women (% age 15+)",fin38.1,Kenya,KEN,..,..,..,..,..
+Received a public sector pension: into a bank or similar financial institution account  (% age 15+),fin38.39a,Kenya,KEN,..,1.36230254133507,..,..,0.76136434580868
+"Received a public sector pension: into a bank or similar financial institution account, men (% age 15+)",fin38.39a.2,Kenya,KEN,..,..,..,..,..
+"Received a public sector pension: into a bank or similar financial institution account, women (% age 15+)",fin38.39a.1,Kenya,KEN,..,..,..,..,..
+Received a public sector pension: into an account  (% age 15+),fin38.39.acc,Kenya,KEN,..,1.64080244861574,..,..,1.13124104734392
+"Received a public sector pension: into an account, men (% age 15+)",fin38.39.acc.2,Kenya,KEN,..,..,..,..,..
+"Received a public sector pension: into an account, women (% age 15+)",fin38.39.acc.1,Kenya,KEN,..,..,..,..,..
+Received digital payments  (% age 15+),g20.received,Kenya,KEN,..,56.7362232339211,..,..,59.8990153592903
+"Received digital payments, men (% age 15+)",g20.received.2,Kenya,KEN,..,62.109586719315,..,..,70.7873493956706
+"Received digital payments, women (% age 15+)",g20.received.1,Kenya,KEN,..,51.6442940543409,..,..,49.4878809017682
+Received domestic remittances  (% age 15+),fh2,Kenya,KEN,..,54.469223182893,..,..,49.8933171840246
+"Received domestic remittances, men (% age 15+)",fh2.2,Kenya,KEN,..,58.5783563221085,..,..,56.5754219783743
+"Received domestic remittances, women (% age 15+)",fh2.1,Kenya,KEN,..,50.5753092514743,..,..,43.5040668872586
+Received domestic remittances: into an account  (% age 15+),fin29,Kenya,KEN,..,40.8696063107657,..,..,43.9465410083878
+"Received domestic remittances: into an account, men (% age 15+)",fin29.2,Kenya,KEN,..,44.238148707311,..,..,51.3136847018774
+"Received domestic remittances: into an account, women (% age 15+)",fin29.1,Kenya,KEN,..,37.6774940763622,..,..,36.9022747960788
+Received government payments  (% age 15+),fing2p,Kenya,KEN,..,17.2063149831794,..,..,17.1889204537774
+"Received government payments, men (% age 15+)",fing2p.2,Kenya,KEN,..,19.2302068477355,..,..,22.5053001056784
+"Received government payments, women (% age 15+)",fing2p.1,Kenya,KEN,..,15.288426109765,..,..,12.1055400947398
+Received government payments: into a bank or similar financial institution account  (% age 15+),fing2p.fin,Kenya,KEN,..,8.89420122436456,..,..,10.1507794756048
+"Received government payments: into a bank or similar financial institution account, men (% age 15+)",fing2p.fin.2,Kenya,KEN,..,..,..,..,13.0000242092576
+"Received government payments: into a bank or similar financial institution account, women (% age 15+)",fing2p.fin.1,Kenya,KEN,..,..,..,..,7.42640769151611
+Received government payments: into an account  (% age 15+),fing2p.acc,Kenya,KEN,..,12.5968690598355,..,..,13.9700232534265
+"Received government payments: into an account, men (% age 15+)",fing2p.acc.2,Kenya,KEN,..,13.8081370731001,..,..,18.8852808795209
+"Received government payments: into an account, women (% age 15+)",fing2p.acc.1,Kenya,KEN,..,11.4490421990993,..,..,9.27018507178636
+Received government transfer  (% age 15+),fin37,Kenya,KEN,..,11.6756402886314,..,..,11.8271603613437
+Received government transfer or pension  (% age 15+),fin37.38,Kenya,KEN,..,12.8723837199947,..,..,12.7951741920607
+"Received government transfer or pension, men (% age 15+)",fin37.38.2,Kenya,KEN,..,14.8783154344378,..,..,16.4775616589535
+"Received government transfer or pension, women (% age 15+)",fin37.38.1,Kenya,KEN,..,10.971514319147,..,..,9.27417355831638
+Received government transfer or pension: into an account  (% age 15+),fin37.38.39.acc,Kenya,KEN,..,8.78170579690405,..,..,9.50363231726662
+"Received government transfer or pension: into an account, men (% age 15+)",fin37.38.39.acc.2,Kenya,KEN,..,..,..,..,..
+"Received government transfer or pension: into an account, women (% age 15+)",fin37.38.39.acc.1,Kenya,KEN,..,..,..,..,..
+Received government transfer or pension: into bank or similar financial institution account  (% age 15+),fin37.38.39a,Kenya,KEN,..,5.57568718703681,..,..,6.04685255978974
+"Received government transfer or pension: into bank or similar financial institution account, men (% age 15+)",fin37.38.39a.2,Kenya,KEN,..,..,..,..,..
+"Received government transfer or pension: into bank or similar financial institution account, women (% age 15+)",fin37.38.39a.1,Kenya,KEN,..,..,..,..,..
+"Received government transfer, men (% age 15+)",fin37.2,Kenya,KEN,..,13.5647489882284,..,..,14.7007179284087
+"Received government transfer, women (% age 15+)",fin37.1,Kenya,KEN,..,9.88547520171248,..,..,9.07954129471836
+Received government transfer: into a bank or similar financial institution account  (% age 15+),fin37.39a,Kenya,KEN,..,4.5892621518779,..,..,5.60304356297282
+"Received government transfer: into a bank or similar financial institution account, men (% age 15+)",fin37.39a.2,Kenya,KEN,..,..,..,..,..
+"Received government transfer: into a bank or similar financial institution account, women (% age 15+)",fin37.39a.1,Kenya,KEN,..,..,..,..,..
+Received government transfer: into an account  (% age 15+),fin37.39.acc,Kenya,KEN,..,7.717190112533,..,..,8.88273208461945
+"Received government transfer: into an account, men (% age 15+)",fin37.39.acc.2,Kenya,KEN,..,..,..,..,..
+"Received government transfer: into an account, women (% age 15+)",fin37.39.acc.1,Kenya,KEN,..,..,..,..,..
+"Received information about account balance from bank through email, SMS, or text message on mobile in the past 12 months  (% age 15+)",fin9a,Kenya,KEN,..,..,..,..,17.4351996130581
+"Received information about account balance from bank through email, SMS, or text message on mobile in the past 12 months, men (% age 15+)",fin9a.2,Kenya,KEN,..,..,..,..,23.3898441466037
+"Received information about account balance from bank through email, SMS, or text message on mobile in the past 12 months, women (% age 15+)",fin9a.1,Kenya,KEN,..,..,..,..,11.7415274058724
+Received international remittances   (% age 15+),fh2a,Kenya,KEN,..,..,..,..,19.6512793506541
+"Received international remittances , men (% age 15+)",fh2a.2,Kenya,KEN,..,..,..,..,22.682505093097
+"Received international remittances , women (% age 15+)",fh2a.1,Kenya,KEN,..,..,..,..,16.7529021820045
+Received payments for agricultural products: in cash only  (% age 15+),fin43c,Kenya,KEN,..,10.0668096469427,..,..,6.66567424438475
+"Received payments for agricultural products: in cash only, men (% age 15+)",fin43c.2,Kenya,KEN,..,10.76889370872,..,..,..
+"Received payments for agricultural products: in cash only, women (% age 15+)",fin43c.1,Kenya,KEN,..,9.40149781192537,..,..,..
+"Received payments for the sale of agricultural products, livestock, or crops  (% age 15+)",fin42,Kenya,KEN,..,29.7567959312293,..,..,25.9810002582773
+"Received payments for the sale of agricultural products, livestock, or crops, men (% age 15+)",fin42.2,Kenya,KEN,..,35.7283003018702,..,..,33.519000839554
+"Received payments for the sale of agricultural products, livestock, or crops, women (% age 15+)",fin42.1,Kenya,KEN,..,24.0980539843073,..,..,18.7733652490705
+Received phone call or SMS asking for money in the past 12 months  (% age 15+),con21,Kenya,KEN,..,..,..,..,49.1980338244002
+"Received phone call or SMS asking for money in the past 12 months, men (% age 15+)",con21.2,Kenya,KEN,..,..,..,..,51.3148886961316
+"Received phone call or SMS asking for money in the past 12 months, women (% age 15+)",con21.1,Kenya,KEN,..,..,..,..,47.1739536829368
+Received private sector wages  (% age 15+),fin32.n33,Kenya,KEN,..,24.1285199426547,..,..,26.2883447955206
+"Received private sector wages, men (% age 15+)",fin32.n33.2,Kenya,KEN,..,27.1813845818717,..,..,31.5818849735295
+"Received private sector wages, women (% age 15+)",fin32.n33.1,Kenya,KEN,..,21.2355515849413,..,..,21.2268029319623
+Received private sector wages: in cash only  (% age 15+),fin32.n33.34c,Kenya,KEN,..,4.6236149392109,..,..,4.51035306730701
+"Received private sector wages: in cash only, men (% age 15+)",fin32.n33.34c.2,Kenya,KEN,..,..,..,..,..
+"Received private sector wages: in cash only, women (% age 15+)",fin32.n33.34c.1,Kenya,KEN,..,..,..,..,..
+Received private sector wages: into a bank or similar financial institution account  (% age 15+),fin32.n33.34a,Kenya,KEN,..,8.90222688164667,..,..,8.95808910892655
+"Received private sector wages: into a bank or similar financial institution account, men (% age 15+)",fin32.n33.34a.2,Kenya,KEN,..,..,..,..,..
+"Received private sector wages: into a bank or similar financial institution account, women (% age 15+)",fin32.n33.34a.1,Kenya,KEN,..,..,..,..,..
+Received private sector wages: into an account  (% age 15+),fin32.n33.acc,Kenya,KEN,..,18.244460904764,..,..,21.3411950943187
+"Received private sector wages: into an account, men (% age 15+)",fin32.n33.acc.2,Kenya,KEN,..,21.9496488655022,..,..,27.0017233429162
+"Received private sector wages: into an account, women (% age 15+)",fin32.n33.acc.1,Kenya,KEN,..,14.7333351928341,..,..,15.9287490304997
+Received public sector wages  (% age 15+),fin32.33,Kenya,KEN,..,5.53077976824299,..,..,5.71679271516349
+"Received public sector wages, men (% age 15+)",fin32.33.2,Kenya,KEN,..,..,..,..,..
+"Received public sector wages, women (% age 15+)",fin32.33.1,Kenya,KEN,..,..,..,..,..
+Received public sector wages: into a bank or similar financial institution account  (% age 15+),fin32.33.34a,Kenya,KEN,..,4.01812210515353,..,..,4.97524992559427
+"Received public sector wages: into a bank or similar financial institution account, men (% age 15+)",fin32.33.34a.2,Kenya,KEN,..,..,..,..,..
+"Received public sector wages: into a bank or similar financial institution account, women (% age 15+)",fin32.33.34a.1,Kenya,KEN,..,..,..,..,..
+Received public sector wages: into an account  (% age 15+),fin32.33.acc,Kenya,KEN,..,5.01201176798979,..,..,5.52615730031086
+"Received public sector wages: into an account, men (% age 15+)",fin32.33.acc.2,Kenya,KEN,..,..,..,..,..
+"Received public sector wages: into an account, women (% age 15+)",fin32.33.acc.1,Kenya,KEN,..,..,..,..,..
+Received wages  (% age 15+),fin32,Kenya,KEN,..,29.6592997108977,..,..,32.0051375106841
+"Received wages, men (% age 15+)",fin32.2,Kenya,KEN,..,33.1687695636044,..,..,38.7555978121509
+"Received wages, women (% age 15+)",fin32.1,Kenya,KEN,..,26.3336412110719,..,..,25.5505275020348
+Received wages: in cash only  (% age 15+),fin34c,Kenya,KEN,..,5.14238293946409,..,..,4.70098848215964
+"Received wages: in cash only, men (% age 15+)",fin34c.2,Kenya,KEN,..,..,..,..,..
+"Received wages: in cash only, women (% age 15+)",fin34c.1,Kenya,KEN,..,..,..,..,..
+Received wages: into a bank or similar financial institution account  (% age 15+),fin34a,Kenya,KEN,..,12.9203489868002,..,..,13.9333390345208
+"Received wages: into a bank or similar financial institution account, men (% age 15+)",fin34a.2,Kenya,KEN,..,15.3244336182339,..,..,19.52880638731
+"Received wages: into a bank or similar financial institution account, women (% age 15+)",fin34a.1,Kenya,KEN,..,10.6421802535193,..,..,8.58310246316642
+Received wages: into an account  (% age 15+),fin32.acc,Kenya,KEN,..,23.2564726727538,..,..,26.8673523946295
+"Received wages: into an account, men (% age 15+)",fin32.acc.2,Kenya,KEN,..,26.8708251949927,..,..,33.7854274818093
+"Received wages: into an account, women (% age 15+)",fin32.acc.1,Kenya,KEN,..,19.8314248189647,..,..,20.2524736005723
+"Retirement age with full benefits, female",SG.AGE.RTRE.FL.FE,Kenya,KEN,..,..,..,60,..
+"Retirement age with full benefits, male",SG.AGE.RTRE.FL.MA,Kenya,KEN,..,..,..,60,..
+"Retirement age with partial benefits, female",SG.AGE.RTRE.PL.FE,Kenya,KEN,..,..,..,..,..
+"Retirement age with partial benefits, male",SG.AGE.RTRE.PL.MA,Kenya,KEN,..,..,..,..,..
+Rural population (% of total population),SP.RUR.TOTL.ZS,Kenya,KEN,72.005,71.507,70.998,70.48,69.951
+"Rural population, female (% of total)",SP.RUR.TOTL.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Rural population, male (% of total)",SP.RUR.TOTL.MA.ZS,Kenya,KEN,..,..,..,..,..
+Saved any money  (% age 15+),save.any.t.d,Kenya,KEN,..,66.7671320369555,..,..,70.1941670327483
+"Saved any money, men (% age 15+)",save.any.t.d.2,Kenya,KEN,..,71.4571204670158,..,..,72.5191115484173
+"Saved any money, women (% age 15+)",save.any.t.d.1,Kenya,KEN,..,62.3227855854579,..,..,67.9711171264877
+Saved at a bank or similar financial institution  (% age 15+),fin17a,Kenya,KEN,..,21.4531739032776,..,..,20.1488814386545
+Saved at a bank or similar financial institution or using a mobile money account  (% age 15+),fin17a.17a1.d,Kenya,KEN,..,45.0110991275483,..,..,54.4225878392456
+"Saved at a bank or similar financial institution or using a mobile money account, men (% age 15+)",fin17a.17a1.d.2,Kenya,KEN,..,50.9401863783047,..,..,59.942550047354
+"Saved at a bank or similar financial institution or using a mobile money account, women (% age 15+)",fin17a.17a1.d.1,Kenya,KEN,..,39.3925526691766,..,..,49.1445472724296
+"Saved at a bank or similar financial institution, men (% age 15+)",fin17a.2,Kenya,KEN,..,28.1037918828551,..,..,25.5115230954635
+"Saved at a bank or similar financial institution, women (% age 15+)",fin17a.1,Kenya,KEN,..,15.1508874779308,..,..,15.0212665849951
+Saved money using a mobile money account  (% age 15+),fin17b,Kenya,KEN,..,37.2453264493391,..,..,50.4706093324556
+"Saved money using a mobile money account, men (% age 15+)",fin17b.2,Kenya,KEN,..,40.7905332935633,..,..,54.9003397086877
+"Saved money using a mobile money account, women (% age 15+)",fin17b.1,Kenya,KEN,..,33.8858027121451,..,..,46.2350193511572
+"Saved or set aside money into an account, monthly  (% age 15+)",fin17dm,Kenya,KEN,..,..,..,..,22.5777319831432
+"Saved or set aside money into an account, monthly, men (% age 15+)",fin17dm.2,Kenya,KEN,..,..,..,..,23.393083365802
+"Saved or set aside money into an account, monthly, women (% age 15+)",fin17dm.1,Kenya,KEN,..,..,..,..,21.7981147481626
+Saved using a savings club or a person outside the family  (% age 15+),fin17c,Kenya,KEN,..,31.6436940558479,..,..,33.9428535465318
+"Saved using a savings club or a person outside the family, men (% age 15+)",fin17c.2,Kenya,KEN,..,28.7865579464521,..,..,30.3375478113662
+"Saved using a savings club or a person outside the family, women (% age 15+)",fin17c.1,Kenya,KEN,..,34.3511853255174,..,..,37.3901506852743
+"School enrollment, preprimary (% gross)",SE.PRE.ENRR,Kenya,KEN,..,..,..,..,..
+"School enrollment, preprimary, female (% gross)",SE.PRE.ENRR.FE,Kenya,KEN,..,..,..,..,..
+"School enrollment, preprimary, male (% gross)",SE.PRE.ENRR.MA,Kenya,KEN,..,..,..,..,..
+"School enrollment, primary (% gross)",SE.PRM.ENRR,Kenya,KEN,..,..,..,..,..
+"School enrollment, primary (% net)",SE.PRM.NENR,Kenya,KEN,..,..,..,..,..
+"School enrollment, primary (gross), gender parity index (GPI)",SE.ENR.PRIM.FM.ZS,Kenya,KEN,..,..,..,..,..
+"School enrollment, primary and secondary (gross), gender parity index (GPI)",SE.ENR.PRSC.FM.ZS,Kenya,KEN,..,..,..,..,..
+"School enrollment, primary, female (% gross)",SE.PRM.ENRR.FE,Kenya,KEN,..,..,..,..,..
+"School enrollment, primary, female (% net)",SE.PRM.NENR.FE,Kenya,KEN,..,..,..,..,..
+"School enrollment, primary, male (% gross)",SE.PRM.ENRR.MA,Kenya,KEN,..,..,..,..,..
+"School enrollment, primary, male (% net)",SE.PRM.NENR.MA,Kenya,KEN,..,..,..,..,..
+"School enrollment, secondary (% gross)",SE.SEC.ENRR,Kenya,KEN,..,..,..,..,..
+"School enrollment, secondary (% net)",SE.SEC.NENR,Kenya,KEN,..,..,..,..,..
+"School enrollment, secondary (gross), gender parity index (GPI)",SE.ENR.SECO.FM.ZS,Kenya,KEN,..,..,..,..,..
+"School enrollment, secondary, female (% gross)",SE.SEC.ENRR.FE,Kenya,KEN,..,..,..,..,..
+"School enrollment, secondary, female (% net)",SE.SEC.NENR.FE,Kenya,KEN,..,..,..,..,..
+"School enrollment, secondary, male (% gross)",SE.SEC.ENRR.MA,Kenya,KEN,..,..,..,..,..
+"School enrollment, secondary, male (% net)",SE.SEC.NENR.MA,Kenya,KEN,..,..,..,..,..
+"School enrollment, tertiary (% gross)",SE.TER.ENRR,Kenya,KEN,..,..,..,..,..
+"School enrollment, tertiary (gross), gender parity index (GPI)",SE.ENR.TERT.FM.ZS,Kenya,KEN,..,..,..,..,..
+"School enrollment, tertiary, female (% gross)",SE.TER.ENRR.FE,Kenya,KEN,..,..,..,..,..
+"School enrollment, tertiary, male (% gross)",SE.TER.ENRR.MA,Kenya,KEN,..,..,..,..,..
+"Secondary education, pupils (% female)",SE.SEC.ENRL.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Secondary education, teachers (% female)",SE.SEC.TCHR.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Secondary education, vocational pupils",SE.SEC.ENRL.VO,Kenya,KEN,..,..,..,..,..
+"Secondary education, vocational pupils (% female)",SE.SEC.ENRL.VO.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Self-employed, female (% of female employment) (modeled ILO estimate)",SL.EMP.SELF.FE.ZS,Kenya,KEN,73.460538576396,75.1475584649379,74.671177801351,74.3860710235485,..
+"Self-employed, male (% of male employment) (modeled ILO estimate)",SL.EMP.SELF.MA.ZS,Kenya,KEN,56.3428304856126,57.9733783446125,57.7701023034235,57.3941303902911,..
+"Self-employed, total (% of total employment) (modeled ILO estimate)",SL.EMP.SELF.ZS,Kenya,KEN,64.2779899929656,65.8803584064679,65.5572759526739,65.2470614726516,..
+Sent a photo in past three months  (% age 15+),con30b,Kenya,KEN,..,..,..,..,45.732032066083
+"Sent a photo in past three months, men (% age 15+)",con30b.2,Kenya,KEN,..,..,..,..,50.5778790107952
+"Sent a photo in past three months, women (% age 15+)",con30b.1,Kenya,KEN,..,..,..,..,41.0985625258022
+Sent a voice message in past three months  (% age 15+),con30a,Kenya,KEN,..,..,..,..,29.4640972546653
+"Sent a voice message in past three months, men (% age 15+)",con30a.2,Kenya,KEN,..,..,..,..,34.5126207948841
+"Sent a voice message in past three months, women (% age 15+)",con30a.1,Kenya,KEN,..,..,..,..,24.6368337620533
+Sent domestic remittances  (% age 15+),fh1,Kenya,KEN,..,47.0785184616813,..,..,45.0794991450741
+"Sent domestic remittances, men (% age 15+)",fh1.2,Kenya,KEN,..,53.2682589592816,..,..,49.4527421821655
+"Sent domestic remittances, women (% age 15+)",fh1.1,Kenya,KEN,..,41.2129706833795,..,..,40.8979208501343
+Sent domestic remittances: using an account  (% age 15+),fin28,Kenya,KEN,..,35.0253016315343,..,..,38.8897771580864
+"Sent domestic remittances: using an account, men (% age 15+)",fin28.2,Kenya,KEN,..,38.5637943857971,..,..,41.6270123512153
+"Sent domestic remittances: using an account, women (% age 15+)",fin28.1,Kenya,KEN,..,31.6721403283505,..,..,36.2725059077454
+Sent or received domestic remittances  (% age 15+),fh1.fh2,Kenya,KEN,..,64.0855935824073,..,..,60.1399348073444
+"Sent or received domestic remittances, men (% age 15+)",fh1.fh2.2,Kenya,KEN,..,68.5139464079051,..,..,65.7488560287139
+"Sent or received domestic remittances, women (% age 15+)",fh1.fh2.1,Kenya,KEN,..,59.8891793567698,..,..,54.7768340058611
+Sent or received domestic remittances: using an account  (% age 15+),fin28.29,Kenya,KEN,..,49.2312053016362,..,..,53.4381617400115
+"Sent or received domestic remittances: using an account, men (% age 15+)",fin28.29.2,Kenya,KEN,..,52.1784430851145,..,..,59.8430975418046
+"Sent or received domestic remittances: using an account, women (% age 15+)",fin28.29.1,Kenya,KEN,..,46.4383315067314,..,..,47.313933037855
+Sex ratio at birth (male births per female births),SP.POP.BRTH.MF,Kenya,KEN,1.022,1.022,1.022,1.022,..
+Share of all students in lower secondary education enrolled in vocational programmes (%),UIS.GTVP.2.V,Kenya,KEN,..,..,..,..,..
+Share of all students in post-secondary non-tertiary education enrolled in vocational programmes (%),UIS.GTVP.4.V,Kenya,KEN,..,..,..,..,..
+Share of all students in upper secondary education enrolled in vocational programmes (%),UIS.GTVP.3.V,Kenya,KEN,..,..,..,..,..
+Share of female business owners (% of total business owners),IC.WEF.LLCO.FE.ZS,Kenya,KEN,..,..,..,..,..
+Share of female directors (% of total directors),IC.WEF.LLCD.FE.ZS,Kenya,KEN,..,..,..,..,..
+Share of female sole proprietors  (% of sole proprietors),IC.WEF.SOLO.FE.ZS,Kenya,KEN,..,..,..,..,..
+Share of female students in lower secondary education enrolled in vocational programmes (%),UIS.GTVP.2.V.F,Kenya,KEN,..,..,..,..,..
+Share of female students in post-secondary non-tertiary education enrolled in vocational programmes (%),UIS.GTVP.4.V.F,Kenya,KEN,..,..,..,..,..
+Share of female students in upper secondary education enrolled in vocational programmes (%),UIS.GTVP.3.V.F,Kenya,KEN,..,..,..,..,..
+Share of male business owners  (% of total business owners),IC.WEF.LLCO.MA.ZS,Kenya,KEN,..,..,..,..,..
+Share of male directors (% of total directors),IC.WEF.LLCD.MA.ZS,Kenya,KEN,..,..,..,..,..
+Share of male sole proprietors  (% of sole proprietors),IC.WEF.SOLO.MA.ZS,Kenya,KEN,..,..,..,..,..
+Share of male students in lower secondary education enrolled in vocational programmes (%),UIS.GTVP.2.V.M,Kenya,KEN,..,..,..,..,..
+Share of male students in post-secondary non-tertiary education enrolled in vocational programmes (%),UIS.GTVP.4.V.M,Kenya,KEN,..,..,..,..,..
+Share of male students in secondary education enrolled in vocational programmes (%),SE.SEC.ENRL.MA.VO.ZS,Kenya,KEN,..,..,..,..,..
+Share of male students in upper secondary education enrolled in vocational programmes (%),UIS.GTVP.3.V.M,Kenya,KEN,..,..,..,..,..
+"Share of youth not in education, employment or training, female (% of female youth population)",SL.UEM.NEET.FE.ZS,Kenya,KEN,..,24.967,..,..,..
+"Share of youth not in education, employment or training, female (% of female youth population) (modeled ILO estimate)",SL.UEM.NEET.FE.ME.ZS,Kenya,KEN,24.943,25.055,25.156,25.271,25.306
+"Share of youth not in education, employment or training, male (% of male youth population)",SL.UEM.NEET.MA.ZS,Kenya,KEN,..,12.206,..,..,..
+"Share of youth not in education, employment or training, male (% of male youth population)  (modeled ILO estimate)",SL.UEM.NEET.MA.ME.ZS,Kenya,KEN,14.038,12.249,12.581,12.757,12.776
+"Share of youth not in education, employment or training, total (% of youth population)",SL.UEM.NEET.ZS,Kenya,KEN,..,18.733,..,..,..
+"Share of youth not in education, employment or training, total (% of youth population)  (modeled ILO estimate)",SL.UEM.NEET.ME.ZS,Kenya,KEN,19.566,18.733,18.938,19.069,19.081
+SIM number registered in own name  (% age 15+),con11,Kenya,KEN,..,..,..,..,78.7047912411494
+"SIM number registered in own name, men (% age 15+)",con11.2,Kenya,KEN,..,..,..,..,79.3249401425634
+"SIM number registered in own name, women (% age 15+)",con11.1,Kenya,KEN,..,..,..,..,78.1118214098848
+Sons and daughters have equal rights to inherit assets from their parents (1=yes; 0=no),SG.IHT.ASST.PT.EQ,Kenya,KEN,1,1,1,1,..
+Start-up procedures to register a business (number),IC.REG.PROC,Kenya,KEN,..,..,..,..,..
+"Start-up procedures to register a business, female (number)",IC.REG.PROC.FE,Kenya,KEN,..,..,..,..,..
+"Start-up procedures to register a business, male (number)",IC.REG.PROC.MA,Kenya,KEN,..,..,..,..,..
+"Stillbirth rate (per 1,000 total births)",SH.DYN.STLB,Kenya,KEN,19,18.1,17,16.3,..
+Store money in account  (% age 15+),fin8,Kenya,KEN,..,..,..,..,17.0552492786048
+"Store money in account, men (% age 15+)",fin8.2,Kenya,KEN,..,..,..,..,22.5862532590348
+"Store money in account, women (% age 15+)",fin8.1,Kenya,KEN,..,..,..,..,11.7666508637374
+"Suicide mortality rate (per 100,000 population)",SH.STA.SUIC.P5,Kenya,KEN,5.59,4.58,..,..,..
+"Suicide mortality rate, female (per 100,000 female population)",SH.STA.SUIC.FE.P5,Kenya,KEN,2.82,2.49,..,..,..
+"Suicide mortality rate, male (per 100,000 male population)",SH.STA.SUIC.MA.P5,Kenya,KEN,8.39,6.69,..,..,..
+Survival Rate from Age 15-60,HD.HCI.AMRT,Kenya,KEN,0.77360212802887,..,..,..,..
+"Survival Rate from Age 15-60, Female",HD.HCI.AMRT.FE,Kenya,KEN,0.808584213256836,..,..,..,..
+"Survival Rate from Age 15-60, Male",HD.HCI.AMRT.MA,Kenya,KEN,0.738337218761444,..,..,..,..
+"Survival to age 65, female, (% of cohort)",SP.DYN.TO65.FE.ZS,Kenya,KEN,58.766956,57.939014,61.55462,61.577045,..
+"Survival to age 65, male, (% of cohort)",SP.DYN.TO65.MA.ZS,Kenya,KEN,47.236211,47.113295,51.396558,51.674743,..
+Teenage mothers (% of women ages 15-19 who have had children or are currently pregnant),SP.MTR.1519.ZS,Kenya,KEN,12.5,..,14.4,..,..
+"Tertiary education, academic staff (% female)",SE.TER.TCHR.FE.ZS,Kenya,KEN,..,..,..,..,..
+The age at which women and men can retire with full pension benefits is the same (1=yes; 0=no),SG.AGE.FUPN.EQ,Kenya,KEN,1,1,1,1,..
+The age at which women and men can retire with partial pension benefits is the same (1=yes; 0=no),SG.AGE.PAPN.EQ,Kenya,KEN,1,1,1,1,..
+The government administers 100 percent of maternity leave benefits (1=yes; 0=no),SH.MMR.LEVE.GT,Kenya,KEN,0,0,0,0,..
+The law grants spouses equal administrative authority over assets during marriage (1=yes; 0=no),SG.LAW.ASST.AR,Kenya,KEN,1,1,1,1,..
+The law is free of legal provisions that require a married woman to obey her husband (1=yes; 0=no),SG.LAW.OBHB.MR.NO,Kenya,KEN,1,1,1,1,..
+The law prohibits discrimination in access to credit based on gender (1=yes; 0=no),SG.LAW.CRDD.GR,Kenya,KEN,1,1,1,1,..
+The law prohibits discrimination in employment based on gender (1=yes; 0=no),SG.LAW.NODC.HR,Kenya,KEN,1,1,1,1,..
+The law provides for the valuation of nonmonetary contributions (1=yes; 0=no),SG.LAW.NMCN,Kenya,KEN,1,1,1,1,..
+The mandatory retirement age for women and men is the same (1=yes; 0=no),SG.AGE.MRET.EQ,Kenya,KEN,1,1,1,1,..
+There are periods of absence due to childcare accounted for in pension benefits (1=yes; 0=no),SG.ABS.PENB,Kenya,KEN,0,0,0,0,..
+There is legislation on sexual harassment in employment (1=yes; 0=no),SG.LEG.SXHR.EM,Kenya,KEN,1,1,1,1,..
+There is legislation specifically addressing domestic violence (1=yes; 0=no),SG.LEG.DVAW,Kenya,KEN,1,1,1,1,..
+There is paid parental leave (1=yes; 0=no),SH.PAR.LEVE.AL,Kenya,KEN,0,0,0,0,..
+Time required to start a business (days),IC.REG.DURS,Kenya,KEN,..,..,..,..,..
+"Time required to start a business, female (days)",IC.REG.DURS.FE,Kenya,KEN,..,..,..,..,..
+"Time required to start a business, male (days)",IC.REG.DURS.MA,Kenya,KEN,..,..,..,..,..
+"Time-related underemployment, female (% of employment)",SL.EMP.UNDR.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Time-related underemployment, male (% of employment)",SL.EMP.UNDR.MA.ZS,Kenya,KEN,..,..,..,..,..
+"Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age)",SH.ALC.PCAP.LI,Kenya,KEN,2.47,..,..,..,..
+"Total alcohol consumption per capita, female (liters of pure alcohol, projected estimates, female 15+ years of age)",SH.ALC.PCAP.FE.LI,Kenya,KEN,0.86,..,..,..,..
+"Total alcohol consumption per capita, male (liters of pure alcohol, projected estimates, male 15+ years of age)",SH.ALC.PCAP.MA.LI,Kenya,KEN,4.14,..,..,..,..
+Unemployment with advanced education (% of total labor force with advanced education),SL.UEM.ADVN.ZS,Kenya,KEN,..,8.619,..,..,..
+"Unemployment with advanced education, female (% of female labor force with advanced education)",SL.UEM.ADVN.FE.ZS,Kenya,KEN,..,11.729,..,..,..
+"Unemployment with advanced education, male (% of male labor force with advanced education)",SL.UEM.ADVN.MA.ZS,Kenya,KEN,..,6.443,..,..,..
+Unemployment with basic education (% of total labor force with basic education),SL.UEM.BASC.ZS,Kenya,KEN,..,3.731,..,..,..
+"Unemployment with basic education, female (% of female labor force with basic education)",SL.UEM.BASC.FE.ZS,Kenya,KEN,..,4.698,..,..,..
+"Unemployment with basic education, male (% of male labor force with basic education)",SL.UEM.BASC.MA.ZS,Kenya,KEN,..,2.724,..,..,..
+Unemployment with intermediate education (% of total labor force with intermediate education),SL.UEM.INTM.ZS,Kenya,KEN,..,7.981,..,..,..
+"Unemployment with intermediate education, female (% of female labor force with intermediate education)",SL.UEM.INTM.FE.ZS,Kenya,KEN,..,11.809,..,..,..
+"Unemployment with intermediate education, male (% of male labor force with intermediate education)",SL.UEM.INTM.MA.ZS,Kenya,KEN,..,4.8,..,..,..
+"Unemployment, female (% of female labor force) (modeled ILO estimate)",SL.UEM.TOTL.FE.ZS,Kenya,KEN,6.652,7.657,7.739,7.55,7.366
+"Unemployment, female (% of female labor force) (national estimate)",SL.UEM.TOTL.FE.NE.ZS,Kenya,KEN,..,7.559,..,..,..
+"Unemployment, male (% of male labor force) (modeled ILO estimate)",SL.UEM.TOTL.MA.ZS,Kenya,KEN,4.707,3.95,3.899,3.795,3.707
+"Unemployment, male (% of male labor force) (national estimate)",SL.UEM.TOTL.MA.NE.ZS,Kenya,KEN,..,3.9,..,..,..
+"Unemployment, total (% of total labor force) (modeled ILO estimate)",SL.UEM.TOTL.ZS,Kenya,KEN,5.619,5.693,5.707,5.567,5.434
+"Unemployment, total (% of total labor force) (national estimate)",SL.UEM.TOTL.NE.ZS,Kenya,KEN,..,5.693,..,..,..
+"Unemployment, youth female (% of female labor force ages 15-24) (modeled ILO estimate)",SL.UEM.1524.FE.ZS,Kenya,KEN,16.68,16.794,16.587,16.362,16.023
+"Unemployment, youth female (% of female labor force ages 15-24) (national estimate)",SL.UEM.1524.FE.NE.ZS,Kenya,KEN,..,17.151,..,..,..
+"Unemployment, youth male (% of male labor force ages 15-24) (modeled ILO estimate)",SL.UEM.1524.MA.ZS,Kenya,KEN,10.937,8.196,8.288,8.156,8.323
+"Unemployment, youth male (% of male labor force ages 15-24) (national estimate)",SL.UEM.1524.MA.NE.ZS,Kenya,KEN,..,8.214,..,..,..
+"Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)",SL.UEM.1524.ZS,Kenya,KEN,13.649,12.232,12.187,12.012,11.93
+"Unemployment, youth total (% of total labor force ages 15-24) (national estimate)",SL.UEM.1524.NE.ZS,Kenya,KEN,..,12.425,..,..,..
+Unmet need for contraception (% of married women ages 15-49),SP.UWT.TFRT,Kenya,KEN,12.707209564311,14.3,13.9,..,..
+Urban population (% of total population),SP.URB.TOTL.IN.ZS,Kenya,KEN,27.995,28.493,29.002,29.52,30.049
+"Urban population, female (% of total)",SP.URB.TOTL.FE.ZS,Kenya,KEN,..,..,..,..,..
+"Urban population, male (% of total)",SP.URB.TOTL.MA.ZS,Kenya,KEN,..,..,..,..,..
+Used a card or mobile phone to make payments  (% age 15+),fin3,Kenya,KEN,..,..,..,..,28.3050362354988
+"Used a card or mobile phone to make payments, men (% age 15+)",fin3.2,Kenya,KEN,..,..,..,..,37.6383906020153
+"Used a card or mobile phone to make payments, women (% age 15+)",fin3.1,Kenya,KEN,..,..,..,..,19.3807318446859
+Used a credit card  (% age 15+),fin22g,Kenya,KEN,..,4.3581231828706,..,..,2.82159317592784
+"Used a credit card, men (% age 15+)",fin22g.2,Kenya,KEN,..,..,..,..,..
+"Used a credit card, women (% age 15+)",fin22g.1,Kenya,KEN,..,..,..,..,..
+Used a mobile phone or the internet to buy something online  (% age 15+),fin26b,Kenya,KEN,..,16.3114844413893,..,..,20.6163352832585
+"Used a mobile phone or the internet to buy something online, men (% age 15+)",fin26b.2,Kenya,KEN,..,19.685658854116,..,..,24.9273344764526
+"Used a mobile phone or the internet to buy something online, women (% age 15+)",fin26b.1,Kenya,KEN,..,13.1140351722569,..,..,16.4942728909171
+Used a mobile phone or the internet to check account balance (% age 15+),fin9b,Kenya,KEN,..,..,..,..,23.9405121521771
+"Used a mobile phone or the internet to check account balance, men (% age 15+)",fin9b.2,Kenya,KEN,..,..,..,..,32.5570229369145
+"Used a mobile phone or the internet to check account balance, women (% age 15+)",fin9b.1,Kenya,KEN,..,..,..,..,15.7016344657597
+Used a mobile phone or the internet to pay bills  (% age 15+),fin26a,Kenya,KEN,..,44.9058719613353,..,..,55.0078445419352
+"Used a mobile phone or the internet to pay bills, men (% age 15+)",fin26a.2,Kenya,KEN,..,52.5772289226674,..,..,57.4912609585008
+"Used a mobile phone or the internet to pay bills, women (% age 15+)",fin26a.1,Kenya,KEN,..,37.6363085929605,..,..,52.6332680327562
+Used mobile phone or card to pay for household food or cleaning supplies  (% age 15+),fin25e1,Kenya,KEN,..,..,..,..,61.5876899856939
+"Used mobile phone or card to pay for household food or cleaning supplies, men (% age 15+)",fin25e1.2,Kenya,KEN,..,..,..,..,64.2562269599446
+"Used mobile phone or card to pay for household food or cleaning supplies, women (% age 15+)",fin25e1.1,Kenya,KEN,..,..,..,..,59.0361061390773
+Used mobile phone or card to pay for in-store purchase  (% age 15+),fin25e2,Kenya,KEN,..,35.6656955769845,..,..,53.8537714579398
+"Used mobile phone or card to pay for in-store purchase, men (% age 15+)",fin25e2.2,Kenya,KEN,..,43.5842615835226,..,..,58.9662391561548
+"Used mobile phone or card to pay for in-store purchase, women (% age 15+)",fin25e2.1,Kenya,KEN,..,28.1618709392645,..,..,48.9653662677597
+Used social media in past three months  (% age 15+),con30c,Kenya,KEN,..,..,..,..,56.7690812408806
+"Used social media in past three months, men (% age 15+)",con30c.2,Kenya,KEN,..,..,..,..,66.4225267052252
+"Used social media in past three months, women (% age 15+)",con30c.1,Kenya,KEN,..,..,..,..,47.5387142837458
+Used the internet in the past three months  (% age 15+),Internet,Kenya,KEN,..,..,..,..,60.4938320326358
+"Used the internet in the past three months, men (% age 15+)",internet.2,Kenya,KEN,..,..,..,..,71.8598622256339
+"Used the internet in the past three months, women (% age 15+)",internet.1,Kenya,KEN,..,..,..,..,49.6259372571647
+"Vocational and Technical enrolment (% of total secondary enrolment), female",SE.SEC.ENRL.FE.VO.ZS,Kenya,KEN,..,..,..,..,..
+"Vocational and Technical enrolment (% of total secondary enrolment), total",SE.SEC.ENRL.VO.ZS,Kenya,KEN,..,..,..,..,..
+"Vulnerable employment, female (% of female employment) (modeled ILO estimate)",SL.EMP.VULN.FE.ZS,Kenya,KEN,72.1903895465658,74.2906715261155,73.8192785039396,73.5554616678897,..
+"Vulnerable employment, male (% of male employment) (modeled ILO estimate)",SL.EMP.VULN.MA.ZS,Kenya,KEN,55.0716317200766,56.8596419921455,56.7131617813415,56.3748251676989,..
+"Vulnerable employment, total (% of total employment) (modeled ILO estimate)",SL.EMP.VULN.ZS,Kenya,KEN,63.0072827692838,64.8848753376137,64.5948129674546,64.3149632696927,..
+"Wage and salaried workers, female (% of female employment) (modeled ILO estimate)",SL.EMP.WORK.FE.ZS,Kenya,KEN,26.539461423604,24.8524415350621,25.3288323946862,25.6139388593637,..
+"Wage and salaried workers, male (% of male employment) (modeled ILO estimate)",SL.EMP.WORK.MA.ZS,Kenya,KEN,43.6571695143874,42.0266216553875,42.2298976965765,42.6058696097089,..
+"Wage and salaried workers, total (% of total employment) (modeled ILO estimate)",SL.EMP.WORK.ZS,Kenya,KEN,35.7220100070344,34.1196415935321,34.4427240473261,34.7529339598964,..
+Wage payments: leave some money in the account  (% age 15+),fin36b,Kenya,KEN,..,..,..,..,19.1184162997163
+"Wage payments: leave some money in the account, men (% age 15+)",fin36b.2,Kenya,KEN,..,..,..,..,23.6391565240494
+"Wage payments: leave some money in the account, women (% age 15+)",fin36b.1,Kenya,KEN,..,..,..,..,14.795805130202
+Wanted fertility rate (births per woman),SP.DYN.WFRT,Kenya,KEN,..,..,2.9,..,..
+Women and girls who have private places to wash and change during menstrual period (% of women and girls ages 15-49 who had a menstrual period within the last year),SG.MHG.PPDP.ZS,Kenya,KEN,..,..,..,..,..
+"Women and girls who have private places to wash and change during menstrual period, rural (% of women and girls ages 15-49 living in rural areas who had a menstrual period within the last year)",SG.MHG.PPDP.RU.ZS,Kenya,KEN,..,..,..,..,..
+"Women and girls who have private places to wash and change during menstrual period, urban (% of women and girls ages 15-49 living in urban areas who had a menstrual period within the last year)",SG.MHG.PPDP.UR.ZS,Kenya,KEN,..,..,..,..,..
+Women and girls who participate in activities during menstrual period (% of women and girls ages 15-49 who had a menstrual period within the last year),SG.MHG.PADP.ZS,Kenya,KEN,..,..,..,..,..
+"Women and girls who participate in activities during menstrual period, rural (% of women and girls ages 15-49 living in rural areas who had a menstrual period within the last year)",SG.MHG.PADP.RU.ZS,Kenya,KEN,..,..,..,..,..
+"Women and girls who participate in activities during menstrual period, urban (% of women and girls ages 15-49 living in urban areas who had a menstrual period within the last year)",SG.MHG.PADP.UR.ZS,Kenya,KEN,..,..,..,..,..
+Women and girls who use menstrual materials (% of women and girls ages 15-49 who had a menstrual period within the last year),SG.MHG.UMDP.ZS,Kenya,KEN,..,..,..,..,..
+"Women and girls who use menstrual materials, rural (% of women and girls ages 15-49 living in rural areas who had a menstrual period within the last year)",SG.MHG.UMDP.RU.ZS,Kenya,KEN,..,..,..,..,..
+"Women and girls who use menstrual materials, urban (% of women and girls ages 15-49 living in urban areas who had a menstrual period within the last year)",SG.MHG.UMDP.UR.ZS,Kenya,KEN,..,..,..,..,..
+Women and men have equal ownership rights to immovable property (1=yes; 0=no),SG.OWN.PRRT.IM,Kenya,KEN,1,1,1,1,..
+Women Business and the Law Index Score (scale 1-100),SG.LAW.INDX,Kenya,KEN,83.75,83.75,83.75,83.75,..
+"Women making their own informed decisions regarding sexual relations, contraceptive use and reproductive health care  (% of women age 15-49)",SG.DMK.SRCR.FN.ZS,Kenya,KEN,..,..,64.8,..,..
+"Women participating in decision of visits to family, relatives, friends (% of women age 15-49)",SG.DMK.VISI.FN.ZS,Kenya,KEN,..,..,81.6,..,..
+Women participating in decision of what food to cook daily (% of women age 15-49),SG.DMK.FOOD.FN.ZS,Kenya,KEN,..,..,..,..,..
+Women participating in making daily purchase decisions (% of women age 15-49),SG.DMK.DPCH.FN.ZS,Kenya,KEN,..,..,..,..,..
+Women participating in making major household purchase decisions (% of women age 15-49),SG.DMK.PRCH.FN.ZS,Kenya,KEN,..,..,78.2,..,..
+"Women participating in none of the three decisions (own health care, major household purchases, and visiting family) (% of women age 15-49)",SG.DMK.NONE.FN.ZS,Kenya,KEN,..,..,5.8,..,..
+Women participating in own health care decisions (% of women age 15-49),SG.DMK.HLTH.FN.ZS,Kenya,KEN,..,..,85.6,..,..
+"Women participating in the three decisions (own health care, major household purchases, and visiting family) (% of women age 15-49)",SG.DMK.ALLD.FN.ZS,Kenya,KEN,..,..,66.2,..,..
+Women who believe a husband is justified in beating his wife (any of five reasons) (%),SG.VAW.REAS.ZS,Kenya,KEN,..,..,32.4,..,..
+Women who believe a husband is justified in beating his wife (any of five reasons) (%): Q1 (lowest),SG.VAW.REAS.Q1.ZS,Kenya,KEN,..,..,52.1,..,..
+Women who believe a husband is justified in beating his wife (any of five reasons) (%): Q2,SG.VAW.REAS.Q2.ZS,Kenya,KEN,..,..,42.1,..,..
+Women who believe a husband is justified in beating his wife (any of five reasons) (%): Q3,SG.VAW.REAS.Q3.ZS,Kenya,KEN,..,..,35.1,..,..
+Women who believe a husband is justified in beating his wife (any of five reasons) (%): Q4,SG.VAW.REAS.Q4.ZS,Kenya,KEN,..,..,27,..,..
+Women who believe a husband is justified in beating his wife (any of five reasons) (%): Q5 (highest),SG.VAW.REAS.Q5.ZS,Kenya,KEN,..,..,16.2,..,..
+Women who believe a husband is justified in beating his wife when she argues with him (%),SG.VAW.ARGU.ZS,Kenya,KEN,..,..,17.5,..,..
+Women who believe a husband is justified in beating his wife when she argues with him (%): Q1 (lowest),SG.VAW.ARGU.Q1.ZS,Kenya,KEN,..,..,32.7,..,..
+Women who believe a husband is justified in beating his wife when she argues with him (%): Q2,SG.VAW.ARGU.Q2.ZS,Kenya,KEN,..,..,24.1,..,..
+Women who believe a husband is justified in beating his wife when she argues with him (%): Q3,SG.VAW.ARGU.Q3.ZS,Kenya,KEN,..,..,18.3,..,..
+Women who believe a husband is justified in beating his wife when she argues with him (%): Q4,SG.VAW.ARGU.Q4.ZS,Kenya,KEN,..,..,13.1,..,..
+Women who believe a husband is justified in beating his wife when she argues with him (%): Q5 (highest),SG.VAW.ARGU.Q5.ZS,Kenya,KEN,..,..,6.9,..,..
+Women who believe a husband is justified in beating his wife when she burns the food (%),SG.VAW.BURN.ZS,Kenya,KEN,..,..,6.4,..,..
+Women who believe a husband is justified in beating his wife when she burns the food (%): Q1 (lowest),SG.VAW.BURN.Q1.ZS,Kenya,KEN,..,..,14.2,..,..
+Women who believe a husband is justified in beating his wife when she burns the food (%): Q2,SG.VAW.BURN.Q2.ZS,Kenya,KEN,..,..,9,..,..
+Women who believe a husband is justified in beating his wife when she burns the food (%): Q3,SG.VAW.BURN.Q3.ZS,Kenya,KEN,..,..,6.6,..,..
+Women who believe a husband is justified in beating his wife when she burns the food (%): Q4,SG.VAW.BURN.Q4.ZS,Kenya,KEN,..,..,3.9,..,..
+Women who believe a husband is justified in beating his wife when she burns the food (%): Q5 (highest),SG.VAW.BURN.Q5.ZS,Kenya,KEN,..,..,1.7,..,..
+Women who believe a husband is justified in beating his wife when she goes out without telling him (%),SG.VAW.GOES.ZS,Kenya,KEN,..,..,13.5,..,..
+Women who believe a husband is justified in beating his wife when she goes out without telling him (%): Q1 (lowest),SG.VAW.GOES.Q1.ZS,Kenya,KEN,..,..,28.1,..,..
+Women who believe a husband is justified in beating his wife when she goes out without telling him (%): Q2,SG.VAW.GOES.Q2.ZS,Kenya,KEN,..,..,18.1,..,..
+Women who believe a husband is justified in beating his wife when she goes out without telling him (%): Q3,SG.VAW.GOES.Q3.ZS,Kenya,KEN,..,..,14,..,..
+Women who believe a husband is justified in beating his wife when she goes out without telling him (%): Q4,SG.VAW.GOES.Q4.ZS,Kenya,KEN,..,..,9.1,..,..
+Women who believe a husband is justified in beating his wife when she goes out without telling him (%): Q5 (highest),SG.VAW.GOES.Q5.ZS,Kenya,KEN,..,..,4.8,..,..
+Women who believe a husband is justified in beating his wife when she neglects the children (%),SG.VAW.NEGL.ZS,Kenya,KEN,..,..,23.5,..,..
+Women who believe a husband is justified in beating his wife when she neglects the children (%): Q1 (lowest),SG.VAW.NEGL.Q1.ZS,Kenya,KEN,..,..,39,..,..
+Women who believe a husband is justified in beating his wife when she neglects the children (%): Q2,SG.VAW.NEGL.Q2.ZS,Kenya,KEN,..,..,31.1,..,..
+Women who believe a husband is justified in beating his wife when she neglects the children (%): Q3,SG.VAW.NEGL.Q3.ZS,Kenya,KEN,..,..,25.6,..,..
+Women who believe a husband is justified in beating his wife when she neglects the children (%): Q4,SG.VAW.NEGL.Q4.ZS,Kenya,KEN,..,..,19.3,..,..
+Women who believe a husband is justified in beating his wife when she neglects the children (%): Q5 (highest),SG.VAW.NEGL.Q5.ZS,Kenya,KEN,..,..,10.8,..,..
+Women who believe a husband is justified in beating his wife when she refuses sex with him (%),SG.VAW.REFU.ZS,Kenya,KEN,..,..,12.7,..,..
+Women who believe a husband is justified in beating his wife when she refuses sex with him (%): Q1 (lowest),SG.VAW.REFU.Q1.ZS,Kenya,KEN,..,..,28.1,..,..
+Women who believe a husband is justified in beating his wife when she refuses sex with him (%): Q2,SG.VAW.REFU.Q2.ZS,Kenya,KEN,..,..,16.7,..,..
+Women who believe a husband is justified in beating his wife when she refuses sex with him (%): Q3,SG.VAW.REFU.Q3.ZS,Kenya,KEN,..,..,13.5,..,..
+Women who believe a husband is justified in beating his wife when she refuses sex with him (%): Q4,SG.VAW.REFU.Q4.ZS,Kenya,KEN,..,..,8.2,..,..
+Women who believe a husband is justified in beating his wife when she refuses sex with him (%): Q5 (highest),SG.VAW.REFU.Q5.ZS,Kenya,KEN,..,..,3.8,..,..
+Women who believe a wife is justified refusing sex with her husband for all of the reasons (%),SG.RSX.REAS.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for all of the reasons (%): Q1 (lowest),SG.RSX.REAS.Q1.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for all of the reasons (%): Q2,SG.RSX.REAS.Q2.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for all of the reasons (%): Q3,SG.RSX.REAS.Q3.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for all of the reasons (%): Q4,SG.RSX.REAS.Q4.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for all of the reasons (%): Q5 (highest),SG.RSX.REAS.Q5.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for none of the reasons (%),SG.RSX.NORS.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for none of the reasons (%): Q1 (lowest),SG.RSX.NORS.Q1.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for none of the reasons (%): Q2,SG.RSX.NORS.Q2.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for none of the reasons (%): Q3,SG.RSX.NORS.Q3.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for none of the reasons (%): Q4,SG.RSX.NORS.Q4.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband for none of the reasons (%): Q5 (highest),SG.RSX.NORS.Q5.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%),SG.RSX.BRTH.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%): Q1 (lowest),SG.RSX.BRTH.Q1.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%): Q2,SG.RSX.BRTH.Q2.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%): Q3,SG.RSX.BRTH.Q3.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%): Q4,SG.RSX.BRTH.Q4.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%): Q5 (highest),SG.RSX.BRTH.Q5.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%),SG.RSX.TIRD.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%): Q1 (lowest),SG.RSX.TIRD.Q1.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%): Q2,SG.RSX.TIRD.Q2.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%): Q3,SG.RSX.TIRD.Q3.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%): Q4,SG.RSX.TIRD.Q4.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%): Q5 (highest),SG.RSX.TIRD.Q5.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%),SG.RSX.SXOT.ZS,Kenya,KEN,..,..,41.2,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%): Q1 (lowest),SG.RSX.SXOT.Q1.ZS,Kenya,KEN,..,..,34.5,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%): Q2,SG.RSX.SXOT.Q2.ZS,Kenya,KEN,..,..,39.9,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%): Q3,SG.RSX.SXOT.Q3.ZS,Kenya,KEN,..,..,40.3,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%): Q4,SG.RSX.SXOT.Q4.ZS,Kenya,KEN,..,..,42.8,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%): Q5 (highest),SG.RSX.SXOT.Q5.ZS,Kenya,KEN,..,..,45.6,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%),SG.RSX.TMDS.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%): Q1 (lowest),SG.RSX.TMDS.Q1.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%): Q2,SG.RSX.TMDS.Q2.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%): Q3,SG.RSX.TMDS.Q3.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%): Q4,SG.RSX.TMDS.Q4.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%): Q5 (highest),SG.RSX.TMDS.Q5.ZS,Kenya,KEN,..,..,..,..,..
+Women who believe religion requires female genital mutilation (% of women ages 15-49 who have heard about FGM),SH.STA.FGMO.RE.FE.ZS,Kenya,KEN,..,..,3.3,..,..
+Women who believe that female genital mutilation should not be continued (% of women ages 15-49 who have heard about FGM),SH.STA.FGMO.NO.FE.ZS,Kenya,KEN,..,..,93.8,..,..
+Women who do not own a house (% of women age 15-49),SG.OWN.HSNO.FE.ZS,Kenya,KEN,..,..,67.2,..,..
+Women who do not own a house (% of women age 15-49): Q1 (lowest),SG.OWN.HSNO.FE.Q1.ZS,Kenya,KEN,..,..,54.2,..,..
+Women who do not own a house (% of women age 15-49): Q2,SG.OWN.HSNO.FE.Q2.ZS,Kenya,KEN,..,..,56,..,..
+Women who do not own a house (% of women age 15-49): Q3,SG.OWN.HSNO.FE.Q3.ZS,Kenya,KEN,..,..,61.3,..,..
+Women who do not own a house (% of women age 15-49): Q4,SG.OWN.HSNO.FE.Q4.ZS,Kenya,KEN,..,..,75.8,..,..
+Women who do not own a house (% of women age 15-49): Q5 (highest),SG.OWN.HSNO.FE.Q5.ZS,Kenya,KEN,..,..,79.7,..,..
+Women who do not own land (% of women age 15-49),SG.OWN.LDNO.FE.ZS,Kenya,KEN,..,..,75.2,..,..
+Women who do not own land (% of women age 15-49): Q1 (lowest),SG.OWN.LDNO.FE.Q1.ZS,Kenya,KEN,..,..,70.8,..,..
+Women who do not own land (% of women age 15-49): Q2,SG.OWN.LDNO.FE.Q2.ZS,Kenya,KEN,..,..,66.8,..,..
+Women who do not own land (% of women age 15-49): Q3,SG.OWN.LDNO.FE.Q3.ZS,Kenya,KEN,..,..,70.6,..,..
+Women who do not own land (% of women age 15-49): Q4,SG.OWN.LDNO.FE.Q4.ZS,Kenya,KEN,..,..,80.9,..,..
+Women who do not own land (% of women age 15-49): Q5 (highest),SG.OWN.LDNO.FE.Q5.ZS,Kenya,KEN,..,..,82.2,..,..
+Women who experienced first sexual violence before age 15 (% of women ages 15-49),SG.VAW.SX15.ZS,Kenya,KEN,..,..,1.9,..,..
+Women who experienced first sexual violence before age 18 (% of women ages 15-49),SG.VAW.SX18.ZS,Kenya,KEN,..,..,4.8,..,..
+Women who experienced first sexual violence before age 22 (% of women ages 15-49),SG.VAW.SX22.ZS,Kenya,KEN,..,..,8,..,..
+Women who have ever experienced  sexual violence committed by their husband/partner  (% of ever-married women ages 15-49),SG.VAW.IPSV.LT.ZS,Kenya,KEN,..,..,11.6,..,..
+Women who have ever experienced emotional violence committed by their husband/partner  (% of ever-married women ages 15-49),SG.VAW.IPEV.LT.ZS,Kenya,KEN,..,..,33.9,..,..
+Women who have ever experienced physical violence committed by their husband/partner (% of ever-married women ages 15-49),SG.VAW.IPPV.LT.ZS,Kenya,KEN,..,..,33,..,..
+Women who have experienced emotional violence committed by their husband/partner in the 12 months (% of ever-married women ages 15-49),SG.VAW.IPEV.LY.ZS,Kenya,KEN,..,..,25,..,..
+Women who have experienced injuries resulting from spousal violence (% of ever-married women ages 15-49 who have ever experienced any physical or sexual violence),SG.VAW.INJR.ZS,Kenya,KEN,..,..,..,..,..
+Women who have experienced physical violence committed by their husband/partner in the 12 months (% of ever-married women ages 15-49),SG.VAW.IPPV.LY.ZS,Kenya,KEN,..,..,18.4,..,..
+Women who have experienced sexual violence committed by their husband/partner in the 12 months (% of ever-married women ages 15-49),SG.VAW.IPSV.LY.ZS,Kenya,KEN,..,..,7.8,..,..
+Women who have not experienced spousal physical or sexual violence (% of currently married women age 15-49 who have been married only once),SG.VAW.IPVE.NV.ZS,Kenya,KEN,..,..,..,..,..
+Women who initiated sexual intercourse before age 15 (% of women ages 15-19),SG.SXL.SX15.YG.FE.ZS,Kenya,KEN,..,..,6.8,..,..
+Women who initiated sexual intercourse by age 15 (% of women ages 20-24),SG.SXL.SX15.OL.FE.ZS,Kenya,KEN,..,..,8.5,..,..
+"Women who never sought help to stop violence, and never told anyone  (% of ever-married women ages 15-49 who have ever experienced any physical or sexual violence)",SG.VAW.HLPV.NV.ZS,Kenya,KEN,..,..,..,..,..
+"Women who never sought help to stop violence, but told someone (% of ever-married women ages 15-49 who have ever experienced any physical or sexual violence)",SG.VAW.HLPV.TD.ZS,Kenya,KEN,..,..,..,..,..
+Women who own a house alone (% of women age 15-49),SG.OWN.HSAL.FE.ZS,Kenya,KEN,..,..,4.5,..,..
+Women who own a house alone (% of women age 15-49): Q1 (lowest),SG.OWN.HSAL.FE.Q1.ZS,Kenya,KEN,..,..,8.8,..,..
+Women who own a house alone (% of women age 15-49): Q2,SG.OWN.HSAL.FE.Q2.ZS,Kenya,KEN,..,..,5.7,..,..
+Women who own a house alone (% of women age 15-49): Q3,SG.OWN.HSAL.FE.Q3.ZS,Kenya,KEN,..,..,4.6,..,..
+Women who own a house alone (% of women age 15-49): Q4,SG.OWN.HSAL.FE.Q4.ZS,Kenya,KEN,..,..,2.9,..,..
+Women who own a house alone (% of women age 15-49): Q5 (highest),SG.OWN.HSAL.FE.Q5.ZS,Kenya,KEN,..,..,2.4,..,..
+Women who own a house both alone and jointly (% of women age 15-49),SG.OWN.HSAJ.FE.ZS,Kenya,KEN,..,..,0.1,..,..
+Women who own a house both alone and jointly (% of women age 15-49): Q1 (lowest),SG.OWN.HSAJ.FE.Q1.ZS,Kenya,KEN,..,..,0.1,..,..
+Women who own a house both alone and jointly (% of women age 15-49): Q2,SG.OWN.HSAJ.FE.Q2.ZS,Kenya,KEN,..,..,0.1,..,..
+Women who own a house both alone and jointly (% of women age 15-49): Q3,SG.OWN.HSAJ.FE.Q3.ZS,Kenya,KEN,..,..,0.1,..,..
+Women who own a house both alone and jointly (% of women age 15-49): Q4,SG.OWN.HSAJ.FE.Q4.ZS,Kenya,KEN,..,..,0.1,..,..
+Women who own a house both alone and jointly (% of women age 15-49): Q5 (highest),SG.OWN.HSAJ.FE.Q5.ZS,Kenya,KEN,..,..,0.1,..,..
+Women who own a house jointly (% of women age 15-49),SG.OWN.HSJT.FE.ZS,Kenya,KEN,..,..,28.2,..,..
+Women who own a house jointly (% of women age 15-49): Q1 (lowest),SG.OWN.HSJT.FE.Q1.ZS,Kenya,KEN,..,..,36.8,..,..
+Women who own a house jointly (% of women age 15-49): Q2,SG.OWN.HSJT.FE.Q2.ZS,Kenya,KEN,..,..,38.3,..,..
+Women who own a house jointly (% of women age 15-49): Q3,SG.OWN.HSJT.FE.Q3.ZS,Kenya,KEN,..,..,34,..,..
+Women who own a house jointly (% of women age 15-49): Q4,SG.OWN.HSJT.FE.Q4.ZS,Kenya,KEN,..,..,21.1,..,..
+Women who own a house jointly (% of women age 15-49): Q5 (highest),SG.OWN.HSJT.FE.Q5.ZS,Kenya,KEN,..,..,17.8,..,..
+Women who own land alone (% of women age 15-49),SG.OWN.LDAL.FE.ZS,Kenya,KEN,..,..,3.1,..,..
+Women who own land alone (% of women age 15-49): Q1 (lowest),SG.OWN.LDAL.FE.Q1.ZS,Kenya,KEN,..,..,4,..,..
+Women who own land alone (% of women age 15-49): Q2,SG.OWN.LDAL.FE.Q2.ZS,Kenya,KEN,..,..,4.1,..,..
+Women who own land alone (% of women age 15-49): Q3,SG.OWN.LDAL.FE.Q3.ZS,Kenya,KEN,..,..,3.1,..,..
+Women who own land alone (% of women age 15-49): Q4,SG.OWN.LDAL.FE.Q4.ZS,Kenya,KEN,..,..,2.2,..,..
+Women who own land alone (% of women age 15-49): Q5 (highest),SG.OWN.LDAL.FE.Q5.ZS,Kenya,KEN,..,..,2.6,..,..
+Women who own land both alone and jointly (% of women age 15-49),SG.OWN.LDAJ.FE.ZS,Kenya,KEN,..,..,0.1,..,..
+Women who own land both alone and jointly (% of women age 15-49): Q1 (lowest),SG.OWN.LDAJ.FE.Q1.ZS,Kenya,KEN,..,..,0.1,..,..
+Women who own land both alone and jointly (% of women age 15-49): Q2,SG.OWN.LDAJ.FE.Q2.ZS,Kenya,KEN,..,..,0,..,..
+Women who own land both alone and jointly (% of women age 15-49): Q3,SG.OWN.LDAJ.FE.Q3.ZS,Kenya,KEN,..,..,0.2,..,..
+Women who own land both alone and jointly (% of women age 15-49): Q4,SG.OWN.LDAJ.FE.Q4.ZS,Kenya,KEN,..,..,0.2,..,..
+Women who own land both alone and jointly (% of women age 15-49): Q5 (highest),SG.OWN.LDAJ.FE.Q5.ZS,Kenya,KEN,..,..,0.1,..,..
+Women who own land jointly (% of women age 15-49),SG.OWN.LDJT.FE.ZS,Kenya,KEN,..,..,21.5,..,..
+Women who own land jointly (% of women age 15-49): Q1 (lowest),SG.OWN.LDJT.FE.Q1.ZS,Kenya,KEN,..,..,25.1,..,..
+Women who own land jointly (% of women age 15-49): Q2,SG.OWN.LDJT.FE.Q2.ZS,Kenya,KEN,..,..,29.1,..,..
+Women who own land jointly (% of women age 15-49): Q3,SG.OWN.LDJT.FE.Q3.ZS,Kenya,KEN,..,..,26,..,..
+Women who own land jointly (% of women age 15-49): Q4,SG.OWN.LDJT.FE.Q4.ZS,Kenya,KEN,..,..,16.7,..,..
+Women who own land jointly (% of women age 15-49): Q5 (highest),SG.OWN.LDJT.FE.Q5.ZS,Kenya,KEN,..,..,15.1,..,..
+Women who were first married by age 15 (% of women ages 20-24),SP.M15.2024.FE.ZS,Kenya,KEN,..,..,2.2,..,..
+Women who were first married by age 18 (% of women ages 20-24),SP.M18.2024.FE.ZS,Kenya,KEN,..,..,12.5,..,..
+Women whose first experience of spousal physical or sexual violence was before marriage  (% of currently married women age 15-49 who have been married only once),SG.VAW.IPVE.BM.ZS,Kenya,KEN,..,..,..,..,..
+Women whose first experience of spousal physical or sexual violence was within five years of marriage  (% of currently married women age 15-49 who have been married only once),SG.VAW.IPVE.M5.ZS,Kenya,KEN,..,..,..,..,..
+Women whose first experience of spousal physical or sexual violence was within ten years of marriage  (% of currently married women age 15-49 who have been married only once),SG.VAW.IPVE.M10.ZS,Kenya,KEN,..,..,..,..,..
+Women whose first experience of spousal physical or sexual violence was within two years of marriage  (% of currently married women age 15-49 who have been married only once),SG.VAW.IPVE.M2.ZS,Kenya,KEN,..,..,..,..,..
+Women whose husband or partner has ever demonstrated controlling behaviors (% of ever-married women ages 15-49),SG.VAW.IPCB.ZS,Kenya,KEN,..,..,20.5,..,..
+Women whose husband or partner has never demonstrated controlling behaviors (% of ever-married women ages 15-49),SG.VAW.IPCB.NV.ZS,Kenya,KEN,..,..,39.6,..,..
+"Women, Business and the Law: Assets Indicator Score (scale 1-100)",SG.LAW.INDX.AS,Kenya,KEN,80,80,80,80,..
+"Women, Business and the Law: Entrepreneurship Indicator Score (scale 1-100)",SG.LAW.INDX.EN,Kenya,KEN,75,75,75,75,..
+"Women, Business and the Law: Marriage Indicator Score (scale 1-100)",SG.LAW.INDX.MR,Kenya,KEN,100,100,100,100,..
+"Women, Business and the Law: Mobility Indicator Score (scale 1-100)",SG.LAW.INDX.MO,Kenya,KEN,100,100,100,100,..
+"Women, Business and the Law: Parenthood Indicator Score (scale 1-100)",SG.LAW.INDX.PR,Kenya,KEN,40,40,40,40,..
+"Women, Business and the Law: Pay Indicator Score (scale 1-100)",SG.LAW.INDX.PY,Kenya,KEN,100,100,100,100,..
+"Women, Business and the Law: Pension Indicator Score (scale 1-100)",SG.LAW.INDX.PE,Kenya,KEN,75,75,75,75,..
+"Women, Business and the Law: Workplace Indicator Score (scale 1-100)",SG.LAW.INDX.WP,Kenya,KEN,100,100,100,100,..
+Women's share of population ages 15+ living with HIV (%),SH.DYN.AIDS.FE.ZS,Kenya,KEN,65.6163973483773,65.8407565972771,66.0227572018032,..,..
+"Youth illiterate population, 15-24 years, % female",UIS.LPP.AG15T24,Kenya,KEN,..,..,..,..,..
+"Youth illiterate population, 15-24 years, both sexes (number)",UIS.LP.AG15T24,Kenya,KEN,..,..,..,..,..
+"Youth illiterate population, 15-24 years, female (number)",UIS.LP.AG15T24.F,Kenya,KEN,..,..,..,..,..
+"Youth illiterate population, 15-24 years, male (number)",UIS.LP.AG15T24.M,Kenya,KEN,..,..,..,..,..
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+Data from database: Gender Statistics,,,,,,,,
+Last Updated: 09/25/2025,,,,,,,,
